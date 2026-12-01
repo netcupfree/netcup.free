@@ -3,7 +3,7 @@
 # ⚡ Verified Netcup Coupons & Voucher Codes
 > 🏷️ Curated and real-time verified Netcup voucher codes. Synchronized directly with [netcup.free](https://netcup.free).
 
-⏰ **Last Updated:** `2026-12-01 02:14:17 UTC` | `10:14:17 CST (UTC+8)` | `04:14:17 CEST (UTC+2)`
+⏰ **Last Updated:** `2026-12-01 02:18:46 UTC` | `10:18:46 CST (UTC+8)` | `04:18:46 CEST (UTC+2)`
 
 ## 🛒 How to Redeem
 - 🇩🇪 **German Checkout:** [https://www.netcup.com/de/checkout/warenkorb](https://www.netcup.com/de/checkout/warenkorb?ref=257842)
