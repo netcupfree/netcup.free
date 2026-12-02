@@ -3,7 +3,7 @@
 # ⚡ Verifizierte Netcup Gutscheine & Rabattcodes
 > 🏷️ Eine kuratierte Liste von aktiven Netcup Gutscheincodes. Automatisch synchronisiert mit [netcup.free](https://netcup.free).
 
-⏰ **Zuletzt aktualisiert:** `2026-12-02 11:20:11 MESZ (Deutschland)` | `09:20:11 UTC`
+⏰ **Zuletzt aktualisiert:** `2026-12-02 11:24:50 MESZ (Deutschland)` | `09:24:50 UTC`
 
 ## 🛒 Gutschein einlösen
 - 🇩🇪 **Deutscher Warenkorb:** [https://www.netcup.com/de/checkout/warenkorb](https://www.netcup.com/de/checkout/warenkorb?ref=257842)
@@ -51,7 +51,7 @@
 ### vServer (VPS G12.5)
 
 - **VPS 1000 G12.5 Voucher (1 Month Free)** - *Best budget starter VPS for personal blogs and lightweight apps.*
-  - [`6877nc17957489160`](https://www.netcup.com/de/checkout/warenkorb?gutschein=6877nc17957489160&ref=257842) *(Klicken zum Einlösen)*
+  - [`6877nc17962034740`](https://www.netcup.com/de/checkout/warenkorb?gutschein=6877nc17962034740&ref=257842) *(Klicken zum Einlösen)*
   - [`6877nc17932657030`](https://www.netcup.com/de/checkout/warenkorb?gutschein=6877nc17932657030&ref=257842) *(Klicken zum Einlösen)*
   - [`6877nc17932654230`](https://www.netcup.com/de/checkout/warenkorb?gutschein=6877nc17932654230&ref=257842) *(Klicken zum Einlösen)*
   - [`6877nc17911205670`](https://www.netcup.com/de/checkout/warenkorb?gutschein=6877nc17911205670&ref=257842) *(Klicken zum Einlösen)*
