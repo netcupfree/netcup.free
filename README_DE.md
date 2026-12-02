@@ -3,7 +3,7 @@
 # ⚡ Verifizierte Netcup Gutscheine & Rabattcodes
 > 🏷️ Eine kuratierte Liste von aktiven Netcup Gutscheincodes. Automatisch synchronisiert mit [netcup.free](https://netcup.free).
 
-⏰ **Zuletzt aktualisiert:** `2026-12-02 18:53:36 MESZ (Deutschland)` | `16:53:36 UTC`
+⏰ **Zuletzt aktualisiert:** `2026-12-02 19:11:42 MESZ (Deutschland)` | `17:11:42 UTC`
 
 ## 🛒 Gutschein einlösen
 - 🇩🇪 **Deutscher Warenkorb:** [https://www.netcup.com/de/checkout/warenkorb](https://www.netcup.com/de/checkout/warenkorb?ref=257842)
@@ -90,11 +90,11 @@
   - [`5208nc17911643230`](https://www.netcup.com/de/checkout/warenkorb?gutschein=5208nc17911643230&ref=257842) *(Klicken zum Einlösen)*
   - [`5208nc17911289550`](https://www.netcup.com/de/checkout/warenkorb?gutschein=5208nc17911289550&ref=257842) *(Klicken zum Einlösen)*
 - **Webhosting 8000 Voucher (30% Lifetime Off)** - *Flagship managed web hosting for enterprise workloads & high storage.*
+  - [`5209nc17962306770`](https://www.netcup.com/de/checkout/warenkorb?gutschein=5209nc17962306770&ref=257842) *(Klicken zum Einlösen)*
   - [`5209nc17961413500`](https://www.netcup.com/de/checkout/warenkorb?gutschein=5209nc17961413500&ref=257842) *(Klicken zum Einlösen)*
   - [`5209nc17911727490`](https://www.netcup.com/de/checkout/warenkorb?gutschein=5209nc17911727490&ref=257842) *(Klicken zum Einlösen)*
   - [`5209nc17910490430`](https://www.netcup.com/de/checkout/warenkorb?gutschein=5209nc17910490430&ref=257842) *(Klicken zum Einlösen)*
   - [`5209nc17910393180`](https://www.netcup.com/de/checkout/warenkorb?gutschein=5209nc17910393180&ref=257842) *(Klicken zum Einlösen)*
-  - [`5209nc17903556441`](https://www.netcup.com/de/checkout/warenkorb?gutschein=5209nc17903556441&ref=257842) *(Klicken zum Einlösen)*
 
 ## 🚀 Technische Spezifikationen (Netcup G12.5 Generation)
 Netcup G12.5-Instanzen verfügen über AMD EPYC™ 9645 Enterprise-Prozessoren mit DDR5 ECC-Arbeitsspeicher, schnellem NVMe/SSD-Speicher und 2,5 GBit/s Bandbreite.
