@@ -3,7 +3,7 @@
 # ⚡ Netcup 优惠码与折扣券实时集合
 > 🏷️ 经过自动实时验证的 Netcup 优惠码集合，与 [netcup.free](https://netcup.free) 网站保持完全同步更新。
 
-⏰ **最后更新时间:** `2026-12-04 08:44:36 北京时间 (UTC+8)` | `02:44:36 德国时间 (UTC+2)`
+⏰ **最后更新时间:** `2026-12-04 08:49:15 北京时间 (UTC+8)` | `02:49:15 德国时间 (UTC+2)`
 
 ## 🛒 快捷兑换通道
 - 🇩🇪 **德语结账购物车:** [netcup.com/de/checkout/warenkorb](https://www.netcup.com/de/checkout/warenkorb?ref=257842)
@@ -78,10 +78,10 @@
 ### Webhosting 虚拟主机 (免税 + 赠免费顶级域名)
 
 - **Webhosting 2000 Voucher (30% Lifetime Off)** - *Managed shared web hosting with included free domain for WordPress.*
+  - [`5207nc17963453390`](https://www.netcup.com/en/checkout/cart?gutschein=5207nc17963453390&ref=257842) *(点击自动填入购物车)*
   - [`5207nc17963113450`](https://www.netcup.com/en/checkout/cart?gutschein=5207nc17963113450&ref=257842) *(点击自动填入购物车)*
   - [`5207nc17962433180`](https://www.netcup.com/en/checkout/cart?gutschein=5207nc17962433180&ref=257842) *(点击自动填入购物车)*
   - [`5207nc17962427730`](https://www.netcup.com/en/checkout/cart?gutschein=5207nc17962427730&ref=257842) *(点击自动填入购物车)*
-  - [`5207nc17961929680`](https://www.netcup.com/en/checkout/cart?gutschein=5207nc17961929680&ref=257842) *(点击自动填入购物车)*
   - [`5207nc17903556251`](https://www.netcup.com/en/checkout/cart?gutschein=5207nc17903556251&ref=257842) *(点击自动填入购物车)*
 - **Webhosting 4000 Voucher (30% Lifetime Off)** - *Advanced web hosting with large storage capacity & multi-site support.*
   - [`5208nc17961951310`](https://www.netcup.com/en/checkout/cart?gutschein=5208nc17961951310&ref=257842) *(点击自动填入购物车)*
