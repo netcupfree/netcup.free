@@ -3,7 +3,7 @@
 # ⚡ Netcup 优惠码与折扣券实时集合
 > 🏷️ 经过自动实时验证的 Netcup 优惠码集合，与 [netcup.free](https://netcup.free) 网站保持完全同步更新。
 
-⏰ **最后更新时间:** `2026-12-05 14:08:08 北京时间 (UTC+8)` | `08:08:08 德国时间 (UTC+2)`
+⏰ **最后更新时间:** `2026-12-05 14:12:47 北京时间 (UTC+8)` | `08:12:47 德国时间 (UTC+2)`
 
 ## 🛒 快捷兑换通道
 - 🇩🇪 **德语结账购物车:** [netcup.com/de/checkout/warenkorb](https://www.netcup.com/de/checkout/warenkorb?ref=257842)
@@ -51,8 +51,8 @@
 ### VPS 云服务器 (G12.5 代 AMD EPYC 9645)
 
 - **VPS 1000 G12.5 Voucher (1 Month Free)** - *Best budget starter VPS for personal blogs and lightweight apps.*
+  - [`6877nc17964511500`](https://www.netcup.com/en/checkout/cart?gutschein=6877nc17964511500&ref=257842) *(点击自动填入购物车)*
   - [`6877nc17963461560`](https://www.netcup.com/en/checkout/cart?gutschein=6877nc17963461560&ref=257842) *(点击自动填入购物车)*
-  - [`6877nc17932657030`](https://www.netcup.com/en/checkout/cart?gutschein=6877nc17932657030&ref=257842) *(点击自动填入购物车)*
   - [`6877nc17932654230`](https://www.netcup.com/en/checkout/cart?gutschein=6877nc17932654230&ref=257842) *(点击自动填入购物车)*
   - [`6877nc17911205670`](https://www.netcup.com/en/checkout/cart?gutschein=6877nc17911205670&ref=257842) *(点击自动填入购物车)*
   - [`6877nc17910741410`](https://www.netcup.com/en/checkout/cart?gutschein=6877nc17910741410&ref=257842) *(点击自动填入购物车)*
