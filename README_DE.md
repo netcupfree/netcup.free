@@ -3,7 +3,7 @@
 # ⚡ Verifizierte Netcup Gutscheine & Rabattcodes
 > 🏷️ Eine kuratierte Liste von aktiven Netcup Gutscheincodes. Automatisch synchronisiert mit [netcup.free](https://netcup.free).
 
-⏰ **Zuletzt aktualisiert:** `2026-12-06 22:59:35 MESZ (Deutschland)` | `20:59:35 UTC`
+⏰ **Zuletzt aktualisiert:** `2026-12-06 23:04:14 MESZ (Deutschland)` | `21:04:14 UTC`
 
 ## 🛒 Gutschein einlösen
 - 🇩🇪 **Deutscher Warenkorb:** [https://www.netcup.com/de/checkout/warenkorb](https://www.netcup.com/de/checkout/warenkorb?ref=257842)
@@ -84,9 +84,9 @@
   - [`5207nc17962433180`](https://www.netcup.com/de/checkout/warenkorb?gutschein=5207nc17962433180&ref=257842) *(Klicken zum Einlösen)*
   - [`5207nc17903556251`](https://www.netcup.com/de/checkout/warenkorb?gutschein=5207nc17903556251&ref=257842) *(Klicken zum Einlösen)*
 - **Webhosting 4000 Voucher (30% Lifetime Off)** - *Advanced web hosting with large storage capacity & multi-site support.*
+  - [`5208nc17965910370`](https://www.netcup.com/de/checkout/warenkorb?gutschein=5208nc17965910370&ref=257842) *(Klicken zum Einlösen)*
   - [`5208nc17965047940`](https://www.netcup.com/de/checkout/warenkorb?gutschein=5208nc17965047940&ref=257842) *(Klicken zum Einlösen)*
   - [`5208nc17963676580`](https://www.netcup.com/de/checkout/warenkorb?gutschein=5208nc17963676580&ref=257842) *(Klicken zum Einlösen)*
-  - [`5208nc17961951310`](https://www.netcup.com/de/checkout/warenkorb?gutschein=5208nc17961951310&ref=257842) *(Klicken zum Einlösen)*
   - [`5208nc17933829670`](https://www.netcup.com/de/checkout/warenkorb?gutschein=5208nc17933829670&ref=257842) *(Klicken zum Einlösen)*
   - [`5208nc17911289550`](https://www.netcup.com/de/checkout/warenkorb?gutschein=5208nc17911289550&ref=257842) *(Klicken zum Einlösen)*
 - **Webhosting 8000 Voucher (30% Lifetime Off)** - *Flagship managed web hosting for enterprise workloads & high storage.*
