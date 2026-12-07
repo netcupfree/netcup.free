@@ -3,7 +3,7 @@
 # ⚡ Verified Netcup Coupons & Voucher Codes
 > 🏷️ Curated and real-time verified Netcup voucher codes. Synchronized directly with [netcup.free](https://netcup.free).
 
-⏰ **Last Updated:** `2026-12-07 06:43:15 UTC` | `14:43:15 CST (UTC+8)` | `08:43:15 CEST (UTC+2)`
+⏰ **Last Updated:** `2026-12-07 06:48:02 UTC` | `14:48:02 CST (UTC+8)` | `08:48:02 CEST (UTC+2)`
 
 ## 🛒 How to Redeem
 - 🇩🇪 **German Checkout:** [https://www.netcup.com/de/checkout/warenkorb](https://www.netcup.com/de/checkout/warenkorb?ref=257842)
@@ -24,9 +24,9 @@
 ### Root Servers (RS G12.5 - Dedicated AMD EPYC Cores)
 
 - **Root Server 1000 G12.5 Voucher (2 Months Free)** - *Dedicated CPU cores & high performance guarantee. Best seller for hosting.*
+  - [`6874nc17966260560`](https://www.netcup.com/en/checkout/cart?gutschein=6874nc17966260560&ref=257842) *(Click code to redeem directly)*
   - [`6874nc17965678970`](https://www.netcup.com/en/checkout/cart?gutschein=6874nc17965678970&ref=257842) *(Click code to redeem directly)*
   - [`6874nc17965670760`](https://www.netcup.com/en/checkout/cart?gutschein=6874nc17965670760&ref=257842) *(Click code to redeem directly)*
-  - [`6874nc17965411560`](https://www.netcup.com/en/checkout/cart?gutschein=6874nc17965411560&ref=257842) *(Click code to redeem directly)*
   - [`6874nc17964953510`](https://www.netcup.com/en/checkout/cart?gutschein=6874nc17964953510&ref=257842) *(Click code to redeem directly)*
   - [`6874nc17964522340`](https://www.netcup.com/en/checkout/cart?gutschein=6874nc17964522340&ref=257842) *(Click code to redeem directly)*
 - **Root Server 2000 G12.5 Voucher (1 Month Free)** - *High performance production environment for medium to large apps.*
@@ -57,9 +57,9 @@
   - [`6877nc17911205670`](https://www.netcup.com/en/checkout/cart?gutschein=6877nc17911205670&ref=257842) *(Click code to redeem directly)*
   - [`6877nc17910741410`](https://www.netcup.com/en/checkout/cart?gutschein=6877nc17910741410&ref=257842) *(Click code to redeem directly)*
 - **VPS 2000 G12.5 Voucher (1 Month Free)** - *Balanced resource allocation for dev testing and Docker containers.*
+  - [`6878nc17966260650`](https://www.netcup.com/en/checkout/cart?gutschein=6878nc17966260650&ref=257842) *(Click code to redeem directly)*
   - [`6878nc17948456480`](https://www.netcup.com/en/checkout/cart?gutschein=6878nc17948456480&ref=257842) *(Click code to redeem directly)*
   - [`6878nc17936029791`](https://www.netcup.com/en/checkout/cart?gutschein=6878nc17936029791&ref=257842) *(Click code to redeem directly)*
-  - [`6878nc17936029790`](https://www.netcup.com/en/checkout/cart?gutschein=6878nc17936029790&ref=257842) *(Click code to redeem directly)*
   - [`6878nc17936024060`](https://www.netcup.com/en/checkout/cart?gutschein=6878nc17936024060&ref=257842) *(Click code to redeem directly)*
   - [`6878nc17903406760`](https://www.netcup.com/en/checkout/cart?gutschein=6878nc17903406760&ref=257842) *(Click code to redeem directly)*
 - **VPS 4000 G12.5 Voucher (1 Month Free)** - *Multi-core & large memory for high-traffic apps and databases.*
