@@ -3,7 +3,7 @@
 # ⚡ Netcup 优惠码与折扣券实时集合
 > 🏷️ 经过自动实时验证的 Netcup 优惠码集合，与 [netcup.free](https://netcup.free) 网站保持完全同步更新。
 
-⏰ **最后更新时间:** `2026-12-10 06:15:54 北京时间 (UTC+8)` | `00:15:54 德国时间 (UTC+2)`
+⏰ **最后更新时间:** `2026-12-10 06:20:38 北京时间 (UTC+8)` | `00:20:38 德国时间 (UTC+2)`
 
 ## 🛒 快捷兑换通道
 - 🇩🇪 **德语结账购物车:** [netcup.com/de/checkout/warenkorb](https://www.netcup.com/de/checkout/warenkorb?ref=257842)
@@ -90,11 +90,11 @@
   - [`5208nc17963676580`](https://www.netcup.com/en/checkout/cart?gutschein=5208nc17963676580&ref=257842) *(点击自动填入购物车)*
   - [`5208nc17933829670`](https://www.netcup.com/en/checkout/cart?gutschein=5208nc17933829670&ref=257842) *(点击自动填入购物车)*
 - **Webhosting 8000 Voucher (30% Lifetime Off)** - *Flagship managed web hosting for enterprise workloads & high storage.*
+  - [`5209nc17968548170`](https://www.netcup.com/en/checkout/cart?gutschein=5209nc17968548170&ref=257842) *(点击自动填入购物车)*
   - [`5209nc17968539900`](https://www.netcup.com/en/checkout/cart?gutschein=5209nc17968539900&ref=257842) *(点击自动填入购物车)*
   - [`5209nc17968436080`](https://www.netcup.com/en/checkout/cart?gutschein=5209nc17968436080&ref=257842) *(点击自动填入购物车)*
   - [`5209nc17968378720`](https://www.netcup.com/en/checkout/cart?gutschein=5209nc17968378720&ref=257842) *(点击自动填入购物车)*
   - [`5209nc17967607690`](https://www.netcup.com/en/checkout/cart?gutschein=5209nc17967607690&ref=257842) *(点击自动填入购物车)*
-  - [`5209nc17910393180`](https://www.netcup.com/en/checkout/cart?gutschein=5209nc17910393180&ref=257842) *(点击自动填入购物车)*
 
 ## 🚀 硬件配置参数表 (Netcup G12.5 代 AMD EPYC™ 9645)
 Netcup 最新 G12.5 代全系产品均搭载 AMD 顶级 EPYC™ 9645 处理器、DDR5 ECC 内存与高速 NVMe/SSD 固态硬盘，且 VPS 与 Root Server 均提供高达 2.5 Gbps 高速带宽：
