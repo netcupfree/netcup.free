@@ -3,7 +3,7 @@
 # ⚡ Verifizierte Netcup Gutscheine & Rabattcodes
 > 🏷️ Eine kuratierte Liste von aktiven Netcup Gutscheincodes. Automatisch synchronisiert mit [netcup.free](https://netcup.free).
 
-⏰ **Zuletzt aktualisiert:** `2026-12-09 20:18:47 MESZ (Deutschland)` | `18:18:47 UTC`
+⏰ **Zuletzt aktualisiert:** `2026-12-09 20:23:27 MESZ (Deutschland)` | `18:23:27 UTC`
 
 ## 🛒 Gutschein einlösen
 - 🇩🇪 **Deutscher Warenkorb:** [https://www.netcup.com/de/checkout/warenkorb](https://www.netcup.com/de/checkout/warenkorb?ref=257842)
@@ -69,11 +69,11 @@
   - [`6879nc17912750261`](https://www.netcup.com/de/checkout/warenkorb?gutschein=6879nc17912750261&ref=257842) *(Klicken zum Einlösen)*
   - [`6879nc17911689540`](https://www.netcup.com/de/checkout/warenkorb?gutschein=6879nc17911689540&ref=257842) *(Klicken zum Einlösen)*
 - **VPS 8000 G12.5 Voucher (1 Month Free)** - *Large specification VPS for resource-intensive concurrent tasks.*
+  - [`6880nc17968405880`](https://www.netcup.com/de/checkout/warenkorb?gutschein=6880nc17968405880&ref=257842) *(Klicken zum Einlösen)*
   - [`6880nc17946123240`](https://www.netcup.com/de/checkout/warenkorb?gutschein=6880nc17946123240&ref=257842) *(Klicken zum Einlösen)*
   - [`6880nc17911914780`](https://www.netcup.com/de/checkout/warenkorb?gutschein=6880nc17911914780&ref=257842) *(Klicken zum Einlösen)*
   - [`6880nc17911738350`](https://www.netcup.com/de/checkout/warenkorb?gutschein=6880nc17911738350&ref=257842) *(Klicken zum Einlösen)*
   - [`6880nc17911667870`](https://www.netcup.com/de/checkout/warenkorb?gutschein=6880nc17911667870&ref=257842) *(Klicken zum Einlösen)*
-  - [`6880nc17911419230`](https://www.netcup.com/de/checkout/warenkorb?gutschein=6880nc17911419230&ref=257842) *(Klicken zum Einlösen)*
 
 ### Webhosting (Inklusivdomain & SSD)
 
