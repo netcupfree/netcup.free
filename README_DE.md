@@ -3,7 +3,7 @@
 # ⚡ Verifizierte Netcup Gutscheine & Rabattcodes
 > 🏷️ Eine kuratierte Liste von aktiven Netcup Gutscheincodes. Automatisch synchronisiert mit [netcup.free](https://netcup.free).
 
-⏰ **Zuletzt aktualisiert:** `2026-12-09 20:59:47 MESZ (Deutschland)` | `18:59:47 UTC`
+⏰ **Zuletzt aktualisiert:** `2026-12-09 21:04:36 MESZ (Deutschland)` | `19:04:36 UTC`
 
 ## 🛒 Gutschein einlösen
 - 🇩🇪 **Deutscher Warenkorb:** [https://www.netcup.com/de/checkout/warenkorb](https://www.netcup.com/de/checkout/warenkorb?ref=257842)
@@ -42,10 +42,10 @@
   - [`36nc17692767970`](https://www.netcup.com/de/checkout/warenkorb?gutschein=36nc17692767970&ref=257842) *(Klicken zum Einlösen)*
   - [`36nc17339203824`](https://www.netcup.com/de/checkout/warenkorb?gutschein=36nc17339203824&ref=257842) *(Klicken zum Einlösen)*
 - **Root Server 8000 G12.5 Voucher (1 Month Free)** - *Flagship dedicated server specs with multi-cores, high RAM & storage.*
+  - [`6876nc17968430490`](https://www.netcup.com/de/checkout/warenkorb?gutschein=6876nc17968430490&ref=257842) *(Klicken zum Einlösen)*
   - [`6876nc17968381510`](https://www.netcup.com/de/checkout/warenkorb?gutschein=6876nc17968381510&ref=257842) *(Klicken zum Einlösen)*
   - [`6876nc17966646360`](https://www.netcup.com/de/checkout/warenkorb?gutschein=6876nc17966646360&ref=257842) *(Klicken zum Einlösen)*
   - [`6876nc17965695200`](https://www.netcup.com/de/checkout/warenkorb?gutschein=6876nc17965695200&ref=257842) *(Klicken zum Einlösen)*
-  - [`6876nc17931574850`](https://www.netcup.com/de/checkout/warenkorb?gutschein=6876nc17931574850&ref=257842) *(Klicken zum Einlösen)*
   - [`6876nc17917707910`](https://www.netcup.com/de/checkout/warenkorb?gutschein=6876nc17917707910&ref=257842) *(Klicken zum Einlösen)*
 
 ### vServer (VPS G12.5)
@@ -69,9 +69,9 @@
   - [`6879nc17912750261`](https://www.netcup.com/de/checkout/warenkorb?gutschein=6879nc17912750261&ref=257842) *(Klicken zum Einlösen)*
   - [`6879nc17911689540`](https://www.netcup.com/de/checkout/warenkorb?gutschein=6879nc17911689540&ref=257842) *(Klicken zum Einlösen)*
 - **VPS 8000 G12.5 Voucher (1 Month Free)** - *Large specification VPS for resource-intensive concurrent tasks.*
+  - [`6880nc17968430590`](https://www.netcup.com/de/checkout/warenkorb?gutschein=6880nc17968430590&ref=257842) *(Klicken zum Einlösen)*
   - [`6880nc17968405880`](https://www.netcup.com/de/checkout/warenkorb?gutschein=6880nc17968405880&ref=257842) *(Klicken zum Einlösen)*
   - [`6880nc17946123240`](https://www.netcup.com/de/checkout/warenkorb?gutschein=6880nc17946123240&ref=257842) *(Klicken zum Einlösen)*
-  - [`6880nc17911914780`](https://www.netcup.com/de/checkout/warenkorb?gutschein=6880nc17911914780&ref=257842) *(Klicken zum Einlösen)*
   - [`6880nc17911738350`](https://www.netcup.com/de/checkout/warenkorb?gutschein=6880nc17911738350&ref=257842) *(Klicken zum Einlösen)*
   - [`6880nc17911667870`](https://www.netcup.com/de/checkout/warenkorb?gutschein=6880nc17911667870&ref=257842) *(Klicken zum Einlösen)*
 

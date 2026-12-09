@@ -3,7 +3,7 @@
 # ⚡ Netcup 优惠码与折扣券实时集合
 > 🏷️ 经过自动实时验证的 Netcup 优惠码集合，与 [netcup.free](https://netcup.free) 网站保持完全同步更新。
 
-⏰ **最后更新时间:** `2026-12-10 02:59:47 北京时间 (UTC+8)` | `20:59:47 德国时间 (UTC+2)`
+⏰ **最后更新时间:** `2026-12-10 03:04:36 北京时间 (UTC+8)` | `21:04:36 德国时间 (UTC+2)`
 
 ## 🛒 快捷兑换通道
 - 🇩🇪 **德语结账购物车:** [netcup.com/de/checkout/warenkorb](https://www.netcup.com/de/checkout/warenkorb?ref=257842)
@@ -42,10 +42,10 @@
   - [`36nc17692767970`](https://www.netcup.com/en/checkout/cart?gutschein=36nc17692767970&ref=257842) *(点击自动填入购物车)*
   - [`36nc17339203824`](https://www.netcup.com/en/checkout/cart?gutschein=36nc17339203824&ref=257842) *(点击自动填入购物车)*
 - **Root Server 8000 G12.5 Voucher (1 Month Free)** - *Flagship dedicated server specs with multi-cores, high RAM & storage.*
+  - [`6876nc17968430490`](https://www.netcup.com/en/checkout/cart?gutschein=6876nc17968430490&ref=257842) *(点击自动填入购物车)*
   - [`6876nc17968381510`](https://www.netcup.com/en/checkout/cart?gutschein=6876nc17968381510&ref=257842) *(点击自动填入购物车)*
   - [`6876nc17966646360`](https://www.netcup.com/en/checkout/cart?gutschein=6876nc17966646360&ref=257842) *(点击自动填入购物车)*
   - [`6876nc17965695200`](https://www.netcup.com/en/checkout/cart?gutschein=6876nc17965695200&ref=257842) *(点击自动填入购物车)*
-  - [`6876nc17931574850`](https://www.netcup.com/en/checkout/cart?gutschein=6876nc17931574850&ref=257842) *(点击自动填入购物车)*
   - [`6876nc17917707910`](https://www.netcup.com/en/checkout/cart?gutschein=6876nc17917707910&ref=257842) *(点击自动填入购物车)*
 
 ### VPS 云服务器 (G12.5 代 AMD EPYC 9645)
@@ -69,9 +69,9 @@
   - [`6879nc17912750261`](https://www.netcup.com/en/checkout/cart?gutschein=6879nc17912750261&ref=257842) *(点击自动填入购物车)*
   - [`6879nc17911689540`](https://www.netcup.com/en/checkout/cart?gutschein=6879nc17911689540&ref=257842) *(点击自动填入购物车)*
 - **VPS 8000 G12.5 Voucher (1 Month Free)** - *Large specification VPS for resource-intensive concurrent tasks.*
+  - [`6880nc17968430590`](https://www.netcup.com/en/checkout/cart?gutschein=6880nc17968430590&ref=257842) *(点击自动填入购物车)*
   - [`6880nc17968405880`](https://www.netcup.com/en/checkout/cart?gutschein=6880nc17968405880&ref=257842) *(点击自动填入购物车)*
   - [`6880nc17946123240`](https://www.netcup.com/en/checkout/cart?gutschein=6880nc17946123240&ref=257842) *(点击自动填入购物车)*
-  - [`6880nc17911914780`](https://www.netcup.com/en/checkout/cart?gutschein=6880nc17911914780&ref=257842) *(点击自动填入购物车)*
   - [`6880nc17911738350`](https://www.netcup.com/en/checkout/cart?gutschein=6880nc17911738350&ref=257842) *(点击自动填入购物车)*
   - [`6880nc17911667870`](https://www.netcup.com/en/checkout/cart?gutschein=6880nc17911667870&ref=257842) *(点击自动填入购物车)*
 
