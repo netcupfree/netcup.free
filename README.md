@@ -3,7 +3,7 @@
 # ⚡ Verified Netcup Coupons & Voucher Codes
 > 🏷️ Curated and real-time verified Netcup voucher codes. Synchronized directly with [netcup.free](https://netcup.free).
 
-⏰ **Last Updated:** `2026-12-09 12:11:51 UTC` | `20:11:51 CST (UTC+8)` | `14:11:51 CEST (UTC+2)`
+⏰ **Last Updated:** `2026-12-09 12:16:31 UTC` | `20:16:31 CST (UTC+8)` | `14:16:31 CEST (UTC+2)`
 
 ## 🛒 How to Redeem
 - 🇩🇪 **German Checkout:** [https://www.netcup.com/de/checkout/warenkorb](https://www.netcup.com/de/checkout/warenkorb?ref=257842)
@@ -51,11 +51,11 @@
 ### VPS (Virtual Private Servers - G12.5)
 
 - **VPS 1000 G12.5 Voucher (1 Month Free)** - *Best budget starter VPS for personal blogs and lightweight apps.*
+  - [`6877nc17968185731`](https://www.netcup.com/en/checkout/cart?gutschein=6877nc17968185731&ref=257842) *(Click code to redeem directly)*
+  - [`6877nc17968185730`](https://www.netcup.com/en/checkout/cart?gutschein=6877nc17968185730&ref=257842) *(Click code to redeem directly)*
   - [`6877nc17967275190`](https://www.netcup.com/en/checkout/cart?gutschein=6877nc17967275190&ref=257842) *(Click code to redeem directly)*
   - [`6877nc17966274230`](https://www.netcup.com/en/checkout/cart?gutschein=6877nc17966274230&ref=257842) *(Click code to redeem directly)*
   - [`6877nc17964511500`](https://www.netcup.com/en/checkout/cart?gutschein=6877nc17964511500&ref=257842) *(Click code to redeem directly)*
-  - [`6877nc17911205670`](https://www.netcup.com/en/checkout/cart?gutschein=6877nc17911205670&ref=257842) *(Click code to redeem directly)*
-  - [`6877nc17910741410`](https://www.netcup.com/en/checkout/cart?gutschein=6877nc17910741410&ref=257842) *(Click code to redeem directly)*
 - **VPS 2000 G12.5 Voucher (1 Month Free)** - *Balanced resource allocation for dev testing and Docker containers.*
   - [`6878nc17966260650`](https://www.netcup.com/en/checkout/cart?gutschein=6878nc17966260650&ref=257842) *(Click code to redeem directly)*
   - [`6878nc17948456480`](https://www.netcup.com/en/checkout/cart?gutschein=6878nc17948456480&ref=257842) *(Click code to redeem directly)*
