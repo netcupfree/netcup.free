@@ -3,7 +3,7 @@
 # ⚡ Verified Netcup Coupons & Voucher Codes
 > 🏷️ Curated and real-time verified Netcup voucher codes. Synchronized directly with [netcup.free](https://netcup.free).
 
-⏰ **Last Updated:** `2026-12-09 21:34:24 UTC` | `05:34:24 CST (UTC+8)` | `23:34:24 CEST (UTC+2)`
+⏰ **Last Updated:** `2026-12-09 21:39:13 UTC` | `05:39:13 CST (UTC+8)` | `23:39:13 CEST (UTC+2)`
 
 ## 🛒 How to Redeem
 - 🇩🇪 **German Checkout:** [https://www.netcup.com/de/checkout/warenkorb](https://www.netcup.com/de/checkout/warenkorb?ref=257842)
@@ -24,9 +24,9 @@
 ### Root Servers (RS G12.5 - Dedicated AMD EPYC Cores)
 
 - **Root Server 1000 G12.5 Voucher (2 Months Free)** - *Dedicated CPU cores & high performance guarantee. Best seller for hosting.*
+  - [`6874nc17968523260`](https://www.netcup.com/en/checkout/cart?gutschein=6874nc17968523260&ref=257842) *(Click code to redeem directly)*
   - [`6874nc17967434880`](https://www.netcup.com/en/checkout/cart?gutschein=6874nc17967434880&ref=257842) *(Click code to redeem directly)*
   - [`6874nc17967212840`](https://www.netcup.com/en/checkout/cart?gutschein=6874nc17967212840&ref=257842) *(Click code to redeem directly)*
-  - [`6874nc17965678970`](https://www.netcup.com/en/checkout/cart?gutschein=6874nc17965678970&ref=257842) *(Click code to redeem directly)*
   - [`6874nc17964953510`](https://www.netcup.com/en/checkout/cart?gutschein=6874nc17964953510&ref=257842) *(Click code to redeem directly)*
   - [`6874nc17964522340`](https://www.netcup.com/en/checkout/cart?gutschein=6874nc17964522340&ref=257842) *(Click code to redeem directly)*
 - **Root Server 2000 G12.5 Voucher (1 Month Free)** - *High performance production environment for medium to large apps.*
@@ -69,10 +69,10 @@
   - [`6879nc17912750261`](https://www.netcup.com/en/checkout/cart?gutschein=6879nc17912750261&ref=257842) *(Click code to redeem directly)*
   - [`6879nc17911689540`](https://www.netcup.com/en/checkout/cart?gutschein=6879nc17911689540&ref=257842) *(Click code to redeem directly)*
 - **VPS 8000 G12.5 Voucher (1 Month Free)** - *Large specification VPS for resource-intensive concurrent tasks.*
+  - [`6880nc17968523350`](https://www.netcup.com/en/checkout/cart?gutschein=6880nc17968523350&ref=257842) *(Click code to redeem directly)*
   - [`6880nc17968487720`](https://www.netcup.com/en/checkout/cart?gutschein=6880nc17968487720&ref=257842) *(Click code to redeem directly)*
   - [`6880nc17968430590`](https://www.netcup.com/en/checkout/cart?gutschein=6880nc17968430590&ref=257842) *(Click code to redeem directly)*
   - [`6880nc17968405880`](https://www.netcup.com/en/checkout/cart?gutschein=6880nc17968405880&ref=257842) *(Click code to redeem directly)*
-  - [`6880nc17946123240`](https://www.netcup.com/en/checkout/cart?gutschein=6880nc17946123240&ref=257842) *(Click code to redeem directly)*
   - [`6880nc17911738350`](https://www.netcup.com/en/checkout/cart?gutschein=6880nc17911738350&ref=257842) *(Click code to redeem directly)*
 
 ### Web Hosting (Shared SSD Hosting + Free Domain)

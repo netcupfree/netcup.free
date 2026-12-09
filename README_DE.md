@@ -3,7 +3,7 @@
 # ⚡ Verifizierte Netcup Gutscheine & Rabattcodes
 > 🏷️ Eine kuratierte Liste von aktiven Netcup Gutscheincodes. Automatisch synchronisiert mit [netcup.free](https://netcup.free).
 
-⏰ **Zuletzt aktualisiert:** `2026-12-09 23:34:24 MESZ (Deutschland)` | `21:34:24 UTC`
+⏰ **Zuletzt aktualisiert:** `2026-12-09 23:39:13 MESZ (Deutschland)` | `21:39:13 UTC`
 
 ## 🛒 Gutschein einlösen
 - 🇩🇪 **Deutscher Warenkorb:** [https://www.netcup.com/de/checkout/warenkorb](https://www.netcup.com/de/checkout/warenkorb?ref=257842)
@@ -24,9 +24,9 @@
 ### Root Server (RS G12.5 - Dedizierte CPU)
 
 - **Root Server 1000 G12.5 Voucher (2 Months Free)** - *Dedicated CPU cores & high performance guarantee. Best seller for hosting.*
+  - [`6874nc17968523260`](https://www.netcup.com/de/checkout/warenkorb?gutschein=6874nc17968523260&ref=257842) *(Klicken zum Einlösen)*
   - [`6874nc17967434880`](https://www.netcup.com/de/checkout/warenkorb?gutschein=6874nc17967434880&ref=257842) *(Klicken zum Einlösen)*
   - [`6874nc17967212840`](https://www.netcup.com/de/checkout/warenkorb?gutschein=6874nc17967212840&ref=257842) *(Klicken zum Einlösen)*
-  - [`6874nc17965678970`](https://www.netcup.com/de/checkout/warenkorb?gutschein=6874nc17965678970&ref=257842) *(Klicken zum Einlösen)*
   - [`6874nc17964953510`](https://www.netcup.com/de/checkout/warenkorb?gutschein=6874nc17964953510&ref=257842) *(Klicken zum Einlösen)*
   - [`6874nc17964522340`](https://www.netcup.com/de/checkout/warenkorb?gutschein=6874nc17964522340&ref=257842) *(Klicken zum Einlösen)*
 - **Root Server 2000 G12.5 Voucher (1 Month Free)** - *High performance production environment for medium to large apps.*
@@ -69,10 +69,10 @@
   - [`6879nc17912750261`](https://www.netcup.com/de/checkout/warenkorb?gutschein=6879nc17912750261&ref=257842) *(Klicken zum Einlösen)*
   - [`6879nc17911689540`](https://www.netcup.com/de/checkout/warenkorb?gutschein=6879nc17911689540&ref=257842) *(Klicken zum Einlösen)*
 - **VPS 8000 G12.5 Voucher (1 Month Free)** - *Large specification VPS for resource-intensive concurrent tasks.*
+  - [`6880nc17968523350`](https://www.netcup.com/de/checkout/warenkorb?gutschein=6880nc17968523350&ref=257842) *(Klicken zum Einlösen)*
   - [`6880nc17968487720`](https://www.netcup.com/de/checkout/warenkorb?gutschein=6880nc17968487720&ref=257842) *(Klicken zum Einlösen)*
   - [`6880nc17968430590`](https://www.netcup.com/de/checkout/warenkorb?gutschein=6880nc17968430590&ref=257842) *(Klicken zum Einlösen)*
   - [`6880nc17968405880`](https://www.netcup.com/de/checkout/warenkorb?gutschein=6880nc17968405880&ref=257842) *(Klicken zum Einlösen)*
-  - [`6880nc17946123240`](https://www.netcup.com/de/checkout/warenkorb?gutschein=6880nc17946123240&ref=257842) *(Klicken zum Einlösen)*
   - [`6880nc17911738350`](https://www.netcup.com/de/checkout/warenkorb?gutschein=6880nc17911738350&ref=257842) *(Klicken zum Einlösen)*
 
 ### Webhosting (Inklusivdomain & SSD)
