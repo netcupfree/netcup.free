@@ -3,7 +3,7 @@
 # ⚡ Verifizierte Netcup Gutscheine & Rabattcodes
 > 🏷️ Eine kuratierte Liste von aktiven Netcup Gutscheincodes. Automatisch synchronisiert mit [netcup.free](https://netcup.free).
 
-⏰ **Zuletzt aktualisiert:** `2026-12-12 08:49:48 MESZ (Deutschland)` | `06:49:48 UTC`
+⏰ **Zuletzt aktualisiert:** `2026-12-12 08:54:55 MESZ (Deutschland)` | `06:54:55 UTC`
 
 ## 🛒 Gutschein einlösen
 - 🇩🇪 **Deutscher Warenkorb:** [https://www.netcup.com/de/checkout/warenkorb](https://www.netcup.com/de/checkout/warenkorb?ref=257842)
@@ -15,11 +15,11 @@
 ### Allgemeine Gutscheine (5 € Neukundengutschein)
 
 - **5 Euro General Voucher (Save 5 €)** - *Save 5€ directly on your first Netcup registration order (new customers only).*
-  - [`36nc17692767974`](https://www.netcup.com/de/checkout/warenkorb?gutschein=36nc17692767974&ref=257842) *(Klicken zum Einlösen)*
-  - [`36nc17692767973`](https://www.netcup.com/de/checkout/warenkorb?gutschein=36nc17692767973&ref=257842) *(Klicken zum Einlösen)*
-  - [`36nc17692767971`](https://www.netcup.com/de/checkout/warenkorb?gutschein=36nc17692767971&ref=257842) *(Klicken zum Einlösen)*
-  - [`36nc17692767970`](https://www.netcup.com/de/checkout/warenkorb?gutschein=36nc17692767970&ref=257842) *(Klicken zum Einlösen)*
-  - [`36nc17339203824`](https://www.netcup.com/de/checkout/warenkorb?gutschein=36nc17339203824&ref=257842) *(Klicken zum Einlösen)*
+  - [`36nc17970584744`](https://www.netcup.com/de/checkout/warenkorb?gutschein=36nc17970584744&ref=257842) *(Klicken zum Einlösen)*
+  - [`36nc17970584743`](https://www.netcup.com/de/checkout/warenkorb?gutschein=36nc17970584743&ref=257842) *(Klicken zum Einlösen)*
+  - [`36nc17970584742`](https://www.netcup.com/de/checkout/warenkorb?gutschein=36nc17970584742&ref=257842) *(Klicken zum Einlösen)*
+  - [`36nc17970584741`](https://www.netcup.com/de/checkout/warenkorb?gutschein=36nc17970584741&ref=257842) *(Klicken zum Einlösen)*
+  - [`36nc17970584740`](https://www.netcup.com/de/checkout/warenkorb?gutschein=36nc17970584740&ref=257842) *(Klicken zum Einlösen)*
 
 ### Root Server (RS G12.5 - Dedizierte CPU)
 
@@ -36,11 +36,11 @@
   - [`6875nc17967242590`](https://www.netcup.com/de/checkout/warenkorb?gutschein=6875nc17967242590&ref=257842) *(Klicken zum Einlösen)*
   - [`6875nc17967191120`](https://www.netcup.com/de/checkout/warenkorb?gutschein=6875nc17967191120&ref=257842) *(Klicken zum Einlösen)*
 - **Root Server 4000 G12.5 Voucher (€5 Off)** - *Extreme computing power with high capacity NVMe storage.*
-  - [`36nc17692767974`](https://www.netcup.com/de/checkout/warenkorb?gutschein=36nc17692767974&ref=257842) *(Klicken zum Einlösen)*
-  - [`36nc17692767973`](https://www.netcup.com/de/checkout/warenkorb?gutschein=36nc17692767973&ref=257842) *(Klicken zum Einlösen)*
-  - [`36nc17692767971`](https://www.netcup.com/de/checkout/warenkorb?gutschein=36nc17692767971&ref=257842) *(Klicken zum Einlösen)*
-  - [`36nc17692767970`](https://www.netcup.com/de/checkout/warenkorb?gutschein=36nc17692767970&ref=257842) *(Klicken zum Einlösen)*
-  - [`36nc17339203824`](https://www.netcup.com/de/checkout/warenkorb?gutschein=36nc17339203824&ref=257842) *(Klicken zum Einlösen)*
+  - [`36nc17970584744`](https://www.netcup.com/de/checkout/warenkorb?gutschein=36nc17970584744&ref=257842) *(Klicken zum Einlösen)*
+  - [`36nc17970584743`](https://www.netcup.com/de/checkout/warenkorb?gutschein=36nc17970584743&ref=257842) *(Klicken zum Einlösen)*
+  - [`36nc17970584742`](https://www.netcup.com/de/checkout/warenkorb?gutschein=36nc17970584742&ref=257842) *(Klicken zum Einlösen)*
+  - [`36nc17970584741`](https://www.netcup.com/de/checkout/warenkorb?gutschein=36nc17970584741&ref=257842) *(Klicken zum Einlösen)*
+  - [`36nc17970584740`](https://www.netcup.com/de/checkout/warenkorb?gutschein=36nc17970584740&ref=257842) *(Klicken zum Einlösen)*
 - **Root Server 8000 G12.5 Voucher (1 Month Free)** - *Flagship dedicated server specs with multi-cores, high RAM & storage.*
   - [`6876nc17968594450`](https://www.netcup.com/de/checkout/warenkorb?gutschein=6876nc17968594450&ref=257842) *(Klicken zum Einlösen)*
   - [`6876nc17968536910`](https://www.netcup.com/de/checkout/warenkorb?gutschein=6876nc17968536910&ref=257842) *(Klicken zum Einlösen)*
