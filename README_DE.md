@@ -3,7 +3,7 @@
 # ⚡ Verifizierte Netcup Gutscheine & Rabattcodes
 > 🏷️ Eine kuratierte Liste von aktiven Netcup Gutscheincodes. Automatisch synchronisiert mit [netcup.free](https://netcup.free).
 
-⏰ **Zuletzt aktualisiert:** `2026-12-12 03:51:56 MESZ (Deutschland)` | `01:51:56 UTC`
+⏰ **Zuletzt aktualisiert:** `2026-12-12 03:56:38 MESZ (Deutschland)` | `01:56:38 UTC`
 
 ## 🛒 Gutschein einlösen
 - 🇩🇪 **Deutscher Warenkorb:** [https://www.netcup.com/de/checkout/warenkorb](https://www.netcup.com/de/checkout/warenkorb?ref=257842)
@@ -24,8 +24,8 @@
 ### Root Server (RS G12.5 - Dedizierte CPU)
 
 - **Root Server 1000 G12.5 Voucher (2 Months Free)** - *Dedicated CPU cores & high performance guarantee. Best seller for hosting.*
+  - [`6874nc17970405800`](https://www.netcup.com/de/checkout/warenkorb?gutschein=6874nc17970405800&ref=257842) *(Klicken zum Einlösen)*
   - [`6874nc17970018100`](https://www.netcup.com/de/checkout/warenkorb?gutschein=6874nc17970018100&ref=257842) *(Klicken zum Einlösen)*
-  - [`6874nc17969813581`](https://www.netcup.com/de/checkout/warenkorb?gutschein=6874nc17969813581&ref=257842) *(Klicken zum Einlösen)*
   - [`6874nc17969813580`](https://www.netcup.com/de/checkout/warenkorb?gutschein=6874nc17969813580&ref=257842) *(Klicken zum Einlösen)*
   - [`6874nc17968800850`](https://www.netcup.com/de/checkout/warenkorb?gutschein=6874nc17968800850&ref=257842) *(Klicken zum Einlösen)*
   - [`6874nc17968798020`](https://www.netcup.com/de/checkout/warenkorb?gutschein=6874nc17968798020&ref=257842) *(Klicken zum Einlösen)*
