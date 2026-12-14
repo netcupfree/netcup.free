@@ -3,7 +3,7 @@
 # ⚡ Verifizierte Netcup Gutscheine & Rabattcodes
 > 🏷️ Eine kuratierte Liste von aktiven Netcup Gutscheincodes. Automatisch synchronisiert mit [netcup.free](https://netcup.free).
 
-⏰ **Zuletzt aktualisiert:** `2026-12-14 16:37:51 MESZ (Deutschland)` | `14:37:51 UTC`
+⏰ **Zuletzt aktualisiert:** `2026-12-14 16:42:23 MESZ (Deutschland)` | `14:42:23 UTC`
 
 ## 🛒 Gutschein einlösen
 - 🇩🇪 **Deutscher Warenkorb:** [https://www.netcup.com/de/checkout/warenkorb](https://www.netcup.com/de/checkout/warenkorb?ref=257842)
@@ -63,8 +63,8 @@
   - [`6878nc17968503990`](https://www.netcup.com/de/checkout/warenkorb?gutschein=6878nc17968503990&ref=257842) *(Klicken zum Einlösen)*
   - [`6878nc17968283230`](https://www.netcup.com/de/checkout/warenkorb?gutschein=6878nc17968283230&ref=257842) *(Klicken zum Einlösen)*
 - **VPS 4000 G12.5 Voucher (1 Month Free)** - *Multi-core & large memory for high-traffic apps and databases.*
+  - [`6879nc17972593210`](https://www.netcup.com/de/checkout/warenkorb?gutschein=6879nc17972593210&ref=257842) *(Klicken zum Einlösen)*
   - [`6879nc17971307220`](https://www.netcup.com/de/checkout/warenkorb?gutschein=6879nc17971307220&ref=257842) *(Klicken zum Einlösen)*
-  - [`6879nc17970918180`](https://www.netcup.com/de/checkout/warenkorb?gutschein=6879nc17970918180&ref=257842) *(Klicken zum Einlösen)*
   - [`6879nc17968578100`](https://www.netcup.com/de/checkout/warenkorb?gutschein=6879nc17968578100&ref=257842) *(Klicken zum Einlösen)*
   - [`6879nc17968424990`](https://www.netcup.com/de/checkout/warenkorb?gutschein=6879nc17968424990&ref=257842) *(Klicken zum Einlösen)*
   - [`6879nc17932812730`](https://www.netcup.com/de/checkout/warenkorb?gutschein=6879nc17932812730&ref=257842) *(Klicken zum Einlösen)*
