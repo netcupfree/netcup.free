@@ -3,7 +3,7 @@
 # ⚡ Verified Netcup Coupons & Voucher Codes
 > 🏷️ Curated and real-time verified Netcup voucher codes. Synchronized directly with [netcup.free](https://netcup.free).
 
-⏰ **Last Updated:** `2026-12-14 18:42:25 UTC` | `02:42:25 CST (UTC+8)` | `20:42:25 CEST (UTC+2)`
+⏰ **Last Updated:** `2026-12-14 18:46:41 UTC` | `02:46:41 CST (UTC+8)` | `20:46:41 CEST (UTC+2)`
 
 ## 🛒 How to Redeem
 - 🇩🇪 **German Checkout:** [https://www.netcup.com/de/checkout/warenkorb](https://www.netcup.com/de/checkout/warenkorb?ref=257842)
@@ -24,11 +24,11 @@
 ### Root Servers (RS G12.5 - Dedicated AMD EPYC Cores)
 
 - **Root Server 1000 G12.5 Voucher (2 Months Free)** - *Dedicated CPU cores & high performance guarantee. Best seller for hosting.*
-  - [`6874nc17972662040`](https://www.netcup.com/en/checkout/cart?gutschein=6874nc17972662040&ref=257842) *(Click code to redeem directly)*
+  - [`6874nc17972739921`](https://www.netcup.com/en/checkout/cart?gutschein=6874nc17972739921&ref=257842) *(Click code to redeem directly)*
+  - [`6874nc17972739920`](https://www.netcup.com/en/checkout/cart?gutschein=6874nc17972739920&ref=257842) *(Click code to redeem directly)*
   - [`6874nc17972342120`](https://www.netcup.com/en/checkout/cart?gutschein=6874nc17972342120&ref=257842) *(Click code to redeem directly)*
   - [`6874nc17971747710`](https://www.netcup.com/en/checkout/cart?gutschein=6874nc17971747710&ref=257842) *(Click code to redeem directly)*
   - [`6874nc17971745140`](https://www.netcup.com/en/checkout/cart?gutschein=6874nc17971745140&ref=257842) *(Click code to redeem directly)*
-  - [`6874nc17970405800`](https://www.netcup.com/en/checkout/cart?gutschein=6874nc17970405800&ref=257842) *(Click code to redeem directly)*
 - **Root Server 2000 G12.5 Voucher (1 Month Free)** - *High performance production environment for medium to large apps.*
   - [`6875nc17972407341`](https://www.netcup.com/en/checkout/cart?gutschein=6875nc17972407341&ref=257842) *(Click code to redeem directly)*
   - [`6875nc17972407340`](https://www.netcup.com/en/checkout/cart?gutschein=6875nc17972407340&ref=257842) *(Click code to redeem directly)*
