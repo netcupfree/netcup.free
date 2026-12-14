@@ -3,7 +3,7 @@
 # ⚡ Verified Netcup Coupons & Voucher Codes
 > 🏷️ Curated and real-time verified Netcup voucher codes. Synchronized directly with [netcup.free](https://netcup.free).
 
-⏰ **Last Updated:** `2026-12-14 09:28:08 UTC` | `17:28:08 CST (UTC+8)` | `11:28:08 CEST (UTC+2)`
+⏰ **Last Updated:** `2026-12-14 09:32:23 UTC` | `17:32:23 CST (UTC+8)` | `11:32:23 CEST (UTC+2)`
 
 ## 🛒 How to Redeem
 - 🇩🇪 **German Checkout:** [https://www.netcup.com/de/checkout/warenkorb](https://www.netcup.com/de/checkout/warenkorb?ref=257842)
@@ -30,9 +30,9 @@
   - [`6874nc17970405800`](https://www.netcup.com/en/checkout/cart?gutschein=6874nc17970405800&ref=257842) *(Click code to redeem directly)*
   - [`6874nc17970018100`](https://www.netcup.com/en/checkout/cart?gutschein=6874nc17970018100&ref=257842) *(Click code to redeem directly)*
 - **Root Server 2000 G12.5 Voucher (1 Month Free)** - *High performance production environment for medium to large apps.*
+  - [`6875nc17972407341`](https://www.netcup.com/en/checkout/cart?gutschein=6875nc17972407341&ref=257842) *(Click code to redeem directly)*
+  - [`6875nc17972407340`](https://www.netcup.com/en/checkout/cart?gutschein=6875nc17972407340&ref=257842) *(Click code to redeem directly)*
   - [`6875nc17969307770`](https://www.netcup.com/en/checkout/cart?gutschein=6875nc17969307770&ref=257842) *(Click code to redeem directly)*
-  - [`6875nc17968578000`](https://www.netcup.com/en/checkout/cart?gutschein=6875nc17968578000&ref=257842) *(Click code to redeem directly)*
-  - [`6875nc17968012710`](https://www.netcup.com/en/checkout/cart?gutschein=6875nc17968012710&ref=257842) *(Click code to redeem directly)*
   - [`6875nc17967242590`](https://www.netcup.com/en/checkout/cart?gutschein=6875nc17967242590&ref=257842) *(Click code to redeem directly)*
   - [`6875nc17967191120`](https://www.netcup.com/en/checkout/cart?gutschein=6875nc17967191120&ref=257842) *(Click code to redeem directly)*
 - **Root Server 4000 G12.5 Voucher (€5 Off)** - *Extreme computing power with high capacity NVMe storage.*
