@@ -3,7 +3,7 @@
 # ⚡ Verified Netcup Coupons & Voucher Codes
 > 🏷️ Curated and real-time verified Netcup voucher codes. Synchronized directly with [netcup.free](https://netcup.free).
 
-⏰ **Last Updated:** `2026-12-17 03:36:02 UTC` | `11:36:02 CST (UTC+8)` | `05:36:02 CEST (UTC+2)`
+⏰ **Last Updated:** `2026-12-17 03:40:18 UTC` | `11:40:18 CST (UTC+8)` | `05:40:18 CEST (UTC+2)`
 
 ## 🛒 How to Redeem
 - 🇩🇪 **German Checkout:** [https://www.netcup.com/de/checkout/warenkorb](https://www.netcup.com/de/checkout/warenkorb?ref=257842)
@@ -24,7 +24,7 @@
 ### Root Servers (RS G12.5 - Dedicated AMD EPYC Cores)
 
 - **Root Server 1000 G12.5 Voucher (2 Months Free)** - *Dedicated CPU cores & high performance guarantee. Best seller for hosting.*
-  - [`6874nc17974718220`](https://www.netcup.com/en/checkout/cart?gutschein=6874nc17974718220&ref=257842) *(Click code to redeem directly)*
+  - [`6874nc17974788080`](https://www.netcup.com/en/checkout/cart?gutschein=6874nc17974788080&ref=257842) *(Click code to redeem directly)*
   - [`6874nc17974563503`](https://www.netcup.com/en/checkout/cart?gutschein=6874nc17974563503&ref=257842) *(Click code to redeem directly)*
   - [`6874nc17974563502`](https://www.netcup.com/en/checkout/cart?gutschein=6874nc17974563502&ref=257842) *(Click code to redeem directly)*
   - [`6874nc17974563501`](https://www.netcup.com/en/checkout/cart?gutschein=6874nc17974563501&ref=257842) *(Click code to redeem directly)*
@@ -51,7 +51,7 @@
 ### VPS (Virtual Private Servers - G12.5)
 
 - **VPS 1000 G12.5 Voucher (1 Month Free)** - *Best budget starter VPS for personal blogs and lightweight apps.*
-  - [`6877nc17974560950`](https://www.netcup.com/en/checkout/cart?gutschein=6877nc17974560950&ref=257842) *(Click code to redeem directly)*
+  - [`6877nc17974788100`](https://www.netcup.com/en/checkout/cart?gutschein=6877nc17974788100&ref=257842) *(Click code to redeem directly)*
   - [`6877nc17971563970`](https://www.netcup.com/en/checkout/cart?gutschein=6877nc17971563970&ref=257842) *(Click code to redeem directly)*
   - [`6877nc17971461830`](https://www.netcup.com/en/checkout/cart?gutschein=6877nc17971461830&ref=257842) *(Click code to redeem directly)*
   - [`6877nc17968185731`](https://www.netcup.com/en/checkout/cart?gutschein=6877nc17968185731&ref=257842) *(Click code to redeem directly)*
