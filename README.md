@@ -3,7 +3,7 @@
 # ⚡ Verified Netcup Coupons & Voucher Codes
 > 🏷️ Curated and real-time verified Netcup voucher codes. Synchronized directly with [netcup.free](https://netcup.free).
 
-⏰ **Last Updated:** `2026-12-22 23:00:01 UTC` | `07:00:01 CST (UTC+8)` | `01:00:01 CEST (UTC+2)`
+⏰ **Last Updated:** `2026-12-22 23:04:16 UTC` | `07:04:16 CST (UTC+8)` | `01:04:16 CEST (UTC+2)`
 
 ## 🛒 How to Redeem
 - 🇩🇪 **German Checkout:** [https://www.netcup.com/de/checkout/warenkorb](https://www.netcup.com/de/checkout/warenkorb?ref=257842)
@@ -57,17 +57,17 @@
   - [`6877nc17978771350`](https://www.netcup.com/en/checkout/cart?gutschein=6877nc17978771350&ref=257842) *(Click code to redeem directly)*
   - [`6877nc17967275190`](https://www.netcup.com/en/checkout/cart?gutschein=6877nc17967275190&ref=257842) *(Click code to redeem directly)*
 - **VPS 2000 G12.5 Voucher (1 Month Free)** - *Balanced resource allocation for dev testing and Docker containers.*
+  - [`6878nc17979806460`](https://www.netcup.com/en/checkout/cart?gutschein=6878nc17979806460&ref=257842) *(Click code to redeem directly)*
   - [`6878nc17979754090`](https://www.netcup.com/en/checkout/cart?gutschein=6878nc17979754090&ref=257842) *(Click code to redeem directly)*
   - [`6878nc17979659420`](https://www.netcup.com/en/checkout/cart?gutschein=6878nc17979659420&ref=257842) *(Click code to redeem directly)*
   - [`6878nc17978734040`](https://www.netcup.com/en/checkout/cart?gutschein=6878nc17978734040&ref=257842) *(Click code to redeem directly)*
   - [`6878nc17968503990`](https://www.netcup.com/en/checkout/cart?gutschein=6878nc17968503990&ref=257842) *(Click code to redeem directly)*
-  - [`6878nc17968283230`](https://www.netcup.com/en/checkout/cart?gutschein=6878nc17968283230&ref=257842) *(Click code to redeem directly)*
 - **VPS 4000 G12.5 Voucher (1 Month Free)** - *Multi-core & large memory for high-traffic apps and databases.*
+  - [`6879nc17979806480`](https://www.netcup.com/en/checkout/cart?gutschein=6879nc17979806480&ref=257842) *(Click code to redeem directly)*
   - [`6879nc17979454720`](https://www.netcup.com/en/checkout/cart?gutschein=6879nc17979454720&ref=257842) *(Click code to redeem directly)*
   - [`6879nc17978828551`](https://www.netcup.com/en/checkout/cart?gutschein=6879nc17978828551&ref=257842) *(Click code to redeem directly)*
   - [`6879nc17978828550`](https://www.netcup.com/en/checkout/cart?gutschein=6879nc17978828550&ref=257842) *(Click code to redeem directly)*
   - [`6879nc17972608770`](https://www.netcup.com/en/checkout/cart?gutschein=6879nc17972608770&ref=257842) *(Click code to redeem directly)*
-  - [`6879nc17972593210`](https://www.netcup.com/en/checkout/cart?gutschein=6879nc17972593210&ref=257842) *(Click code to redeem directly)*
 - **VPS 8000 G12.5 Voucher (1 Month Free)** - *Large specification VPS for resource-intensive concurrent tasks.*
   - [`6880nc17979499710`](https://www.netcup.com/en/checkout/cart?gutschein=6880nc17979499710&ref=257842) *(Click code to redeem directly)*
   - [`6880nc17968487720`](https://www.netcup.com/en/checkout/cart?gutschein=6880nc17968487720&ref=257842) *(Click code to redeem directly)*
