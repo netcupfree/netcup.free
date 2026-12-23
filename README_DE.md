@@ -3,7 +3,7 @@
 # ⚡ Verifizierte Netcup Gutscheine & Rabattcodes
 > 🏷️ Eine kuratierte Liste von aktiven Netcup Gutscheincodes. Automatisch synchronisiert mit [netcup.free](https://netcup.free).
 
-⏰ **Zuletzt aktualisiert:** `2026-12-24 01:16:55 MESZ (Deutschland)` | `23:16:55 UTC`
+⏰ **Zuletzt aktualisiert:** `2026-12-24 01:21:10 MESZ (Deutschland)` | `23:21:10 UTC`
 
 ## 🛒 Gutschein einlösen
 - 🇩🇪 **Deutscher Warenkorb:** [https://www.netcup.com/de/checkout/warenkorb](https://www.netcup.com/de/checkout/warenkorb?ref=257842)
@@ -30,7 +30,7 @@
   - [`6874nc17980301840`](https://www.netcup.com/de/checkout/warenkorb?gutschein=6874nc17980301840&ref=257842) *(Klicken zum Einlösen)*
   - [`6874nc17976867680`](https://www.netcup.com/de/checkout/warenkorb?gutschein=6874nc17976867680&ref=257842) *(Klicken zum Einlösen)*
 - **Root Server 2000 G12.5 Voucher (1 Month Free)** - *High performance production environment for medium to large apps.*
-  - [`6875nc17980638370`](https://www.netcup.com/de/checkout/warenkorb?gutschein=6875nc17980638370&ref=257842) *(Klicken zum Einlösen)*
+  - [`6875nc17980680600`](https://www.netcup.com/de/checkout/warenkorb?gutschein=6875nc17980680600&ref=257842) *(Klicken zum Einlösen)*
   - [`6875nc17980439140`](https://www.netcup.com/de/checkout/warenkorb?gutschein=6875nc17980439140&ref=257842) *(Klicken zum Einlösen)*
   - [`6875nc17980434130`](https://www.netcup.com/de/checkout/warenkorb?gutschein=6875nc17980434130&ref=257842) *(Klicken zum Einlösen)*
   - [`6875nc17980306910`](https://www.netcup.com/de/checkout/warenkorb?gutschein=6875nc17980306910&ref=257842) *(Klicken zum Einlösen)*
@@ -42,10 +42,10 @@
   - [`36nc17970584741`](https://www.netcup.com/de/checkout/warenkorb?gutschein=36nc17970584741&ref=257842) *(Klicken zum Einlösen)*
   - [`36nc17970584740`](https://www.netcup.com/de/checkout/warenkorb?gutschein=36nc17970584740&ref=257842) *(Klicken zum Einlösen)*
 - **Root Server 8000 G12.5 Voucher (1 Month Free)** - *Flagship dedicated server specs with multi-cores, high RAM & storage.*
+  - [`6876nc17980680620`](https://www.netcup.com/de/checkout/warenkorb?gutschein=6876nc17980680620&ref=257842) *(Klicken zum Einlösen)*
   - [`6876nc17980551220`](https://www.netcup.com/de/checkout/warenkorb?gutschein=6876nc17980551220&ref=257842) *(Klicken zum Einlösen)*
   - [`6876nc17979786550`](https://www.netcup.com/de/checkout/warenkorb?gutschein=6876nc17979786550&ref=257842) *(Klicken zum Einlösen)*
   - [`6876nc17979462280`](https://www.netcup.com/de/checkout/warenkorb?gutschein=6876nc17979462280&ref=257842) *(Klicken zum Einlösen)*
-  - [`6876nc17979449620`](https://www.netcup.com/de/checkout/warenkorb?gutschein=6876nc17979449620&ref=257842) *(Klicken zum Einlösen)*
   - [`6876nc17968536910`](https://www.netcup.com/de/checkout/warenkorb?gutschein=6876nc17968536910&ref=257842) *(Klicken zum Einlösen)*
 
 ### vServer (VPS G12.5)
