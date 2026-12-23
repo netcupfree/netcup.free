@@ -3,7 +3,7 @@
 # ⚡ Verifizierte Netcup Gutscheine & Rabattcodes
 > 🏷️ Eine kuratierte Liste von aktiven Netcup Gutscheincodes. Automatisch synchronisiert mit [netcup.free](https://netcup.free).
 
-⏰ **Zuletzt aktualisiert:** `2026-12-23 21:41:17 MESZ (Deutschland)` | `19:41:17 UTC`
+⏰ **Zuletzt aktualisiert:** `2026-12-23 21:45:30 MESZ (Deutschland)` | `19:45:30 UTC`
 
 ## 🛒 Gutschein einlösen
 - 🇩🇪 **Deutscher Warenkorb:** [https://www.netcup.com/de/checkout/warenkorb](https://www.netcup.com/de/checkout/warenkorb?ref=257842)
@@ -42,8 +42,8 @@
   - [`36nc17970584741`](https://www.netcup.com/de/checkout/warenkorb?gutschein=36nc17970584741&ref=257842) *(Klicken zum Einlösen)*
   - [`36nc17970584740`](https://www.netcup.com/de/checkout/warenkorb?gutschein=36nc17970584740&ref=257842) *(Klicken zum Einlösen)*
 - **Root Server 8000 G12.5 Voucher (1 Month Free)** - *Flagship dedicated server specs with multi-cores, high RAM & storage.*
+  - [`6876nc17980551220`](https://www.netcup.com/de/checkout/warenkorb?gutschein=6876nc17980551220&ref=257842) *(Klicken zum Einlösen)*
   - [`6876nc17979786550`](https://www.netcup.com/de/checkout/warenkorb?gutschein=6876nc17979786550&ref=257842) *(Klicken zum Einlösen)*
-  - [`6876nc17979784020`](https://www.netcup.com/de/checkout/warenkorb?gutschein=6876nc17979784020&ref=257842) *(Klicken zum Einlösen)*
   - [`6876nc17979462280`](https://www.netcup.com/de/checkout/warenkorb?gutschein=6876nc17979462280&ref=257842) *(Klicken zum Einlösen)*
   - [`6876nc17979449620`](https://www.netcup.com/de/checkout/warenkorb?gutschein=6876nc17979449620&ref=257842) *(Klicken zum Einlösen)*
   - [`6876nc17968536910`](https://www.netcup.com/de/checkout/warenkorb?gutschein=6876nc17968536910&ref=257842) *(Klicken zum Einlösen)*
