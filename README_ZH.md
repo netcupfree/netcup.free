@@ -3,7 +3,7 @@
 # ⚡ Netcup 优惠码与折扣券实时集合
 > 🏷️ 经过自动实时验证的 Netcup 优惠码集合，与 [netcup.free](https://netcup.free) 网站保持完全同步更新。
 
-⏰ **最后更新时间:** `2026-12-29 01:50:40 北京时间 (UTC+8)` | `19:50:40 德国时间 (UTC+2)`
+⏰ **最后更新时间:** `2026-12-29 02:33:37 北京时间 (UTC+8)` | `20:33:37 德国时间 (UTC+2)`
 
 ## 🛒 快捷兑换通道
 - 🇩🇪 **德语结账购物车:** [netcup.com/de/checkout/warenkorb](https://www.netcup.com/de/checkout/warenkorb?ref=257842)
@@ -33,7 +33,6 @@
   - [`6875nc17983456990`](https://www.netcup.com/en/checkout/cart?gutschein=6875nc17983456990&ref=257842) *(点击自动填入购物车)*
   - [`6875nc17982312260`](https://www.netcup.com/en/checkout/cart?gutschein=6875nc17982312260&ref=257842) *(点击自动填入购物车)*
   - [`6875nc17981734620`](https://www.netcup.com/en/checkout/cart?gutschein=6875nc17981734620&ref=257842) *(点击自动填入购物车)*
-  - [`6875nc17980306910`](https://www.netcup.com/en/checkout/cart?gutschein=6875nc17980306910&ref=257842) *(点击自动填入购物车)*
 - **Root Server 4000 G12.5 Voucher (€5 Off)** - *Extreme computing power with high capacity NVMe storage.*
   - [`36nc17970584744`](https://www.netcup.com/en/checkout/cart?gutschein=36nc17970584744&ref=257842) *(点击自动填入购物车)*
   - [`36nc17970584743`](https://www.netcup.com/en/checkout/cart?gutschein=36nc17970584743&ref=257842) *(点击自动填入购物车)*
@@ -43,7 +42,6 @@
 - **Root Server 8000 G12.5 Voucher (1 Month Free)** - *Flagship dedicated server specs with multi-cores, high RAM & storage.*
   - [`6876nc17984693530`](https://www.netcup.com/en/checkout/cart?gutschein=6876nc17984693530&ref=257842) *(点击自动填入购物车)*
   - [`6876nc17980680620`](https://www.netcup.com/en/checkout/cart?gutschein=6876nc17980680620&ref=257842) *(点击自动填入购物车)*
-  - [`6876nc17980551220`](https://www.netcup.com/en/checkout/cart?gutschein=6876nc17980551220&ref=257842) *(点击自动填入购物车)*
   - [`6876nc17979786550`](https://www.netcup.com/en/checkout/cart?gutschein=6876nc17979786550&ref=257842) *(点击自动填入购物车)*
   - [`6876nc17968536910`](https://www.netcup.com/en/checkout/cart?gutschein=6876nc17968536910&ref=257842) *(点击自动填入购物车)*
 
@@ -66,10 +64,8 @@
   - [`6879nc17984638440`](https://www.netcup.com/en/checkout/cart?gutschein=6879nc17984638440&ref=257842) *(点击自动填入购物车)*
   - [`6879nc17982165470`](https://www.netcup.com/en/checkout/cart?gutschein=6879nc17982165470&ref=257842) *(点击自动填入购物车)*
   - [`6879nc17980884810`](https://www.netcup.com/en/checkout/cart?gutschein=6879nc17980884810&ref=257842) *(点击自动填入购物车)*
-  - [`6879nc17980615930`](https://www.netcup.com/en/checkout/cart?gutschein=6879nc17980615930&ref=257842) *(点击自动填入购物车)*
 - **VPS 8000 G12.5 Voucher (1 Month Free)** - *Large specification VPS for resource-intensive concurrent tasks.*
   - [`6880nc17984606100`](https://www.netcup.com/en/checkout/cart?gutschein=6880nc17984606100&ref=257842) *(点击自动填入购物车)*
-  - [`6880nc17983924430`](https://www.netcup.com/en/checkout/cart?gutschein=6880nc17983924430&ref=257842) *(点击自动填入购物车)*
   - [`6880nc17980633350`](https://www.netcup.com/en/checkout/cart?gutschein=6880nc17980633350&ref=257842) *(点击自动填入购物车)*
   - [`6880nc17980506470`](https://www.netcup.com/en/checkout/cart?gutschein=6880nc17980506470&ref=257842) *(点击自动填入购物车)*
   - [`6880nc17911738350`](https://www.netcup.com/en/checkout/cart?gutschein=6880nc17911738350&ref=257842) *(点击自动填入购物车)*
