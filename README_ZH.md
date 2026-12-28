@@ -3,7 +3,7 @@
 # ⚡ Netcup 优惠码与折扣券实时集合
 > 🏷️ 经过自动实时验证的 Netcup 优惠码集合，与 [netcup.free](https://netcup.free) 网站保持完全同步更新。
 
-⏰ **最后更新时间:** `2026-12-29 05:22:00 北京时间 (UTC+8)` | `23:22:00 德国时间 (UTC+2)`
+⏰ **最后更新时间:** `2026-12-29 05:26:12 北京时间 (UTC+8)` | `23:26:12 德国时间 (UTC+2)`
 
 ## 🛒 快捷兑换通道
 - 🇩🇪 **德语结账购物车:** [netcup.com/de/checkout/warenkorb](https://www.netcup.com/de/checkout/warenkorb?ref=257842)
@@ -30,8 +30,8 @@
   - [`6874nc17984031210`](https://www.netcup.com/en/checkout/cart?gutschein=6874nc17984031210&ref=257842) *(点击自动填入购物车)*
   - [`6874nc17983509210`](https://www.netcup.com/en/checkout/cart?gutschein=6874nc17983509210&ref=257842) *(点击自动填入购物车)*
 - **Root Server 2000 G12.5 Voucher (1 Month Free)** - *High performance production environment for medium to large apps.*
+  - [`6875nc17984931650`](https://www.netcup.com/en/checkout/cart?gutschein=6875nc17984931650&ref=257842) *(点击自动填入购物车)*
   - [`6875nc17984837191`](https://www.netcup.com/en/checkout/cart?gutschein=6875nc17984837191&ref=257842) *(点击自动填入购物车)*
-  - [`6875nc17984837190`](https://www.netcup.com/en/checkout/cart?gutschein=6875nc17984837190&ref=257842) *(点击自动填入购物车)*
   - [`6875nc17984210190`](https://www.netcup.com/en/checkout/cart?gutschein=6875nc17984210190&ref=257842) *(点击自动填入购物车)*
   - [`6875nc17983456990`](https://www.netcup.com/en/checkout/cart?gutschein=6875nc17983456990&ref=257842) *(点击自动填入购物车)*
   - [`6875nc17982312260`](https://www.netcup.com/en/checkout/cart?gutschein=6875nc17982312260&ref=257842) *(点击自动填入购物车)*
