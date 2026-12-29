@@ -3,7 +3,7 @@
 # ⚡ Verifizierte Netcup Gutscheine & Rabattcodes
 > 🏷️ Eine kuratierte Liste von aktiven Netcup Gutscheincodes. Automatisch synchronisiert mit [netcup.free](https://netcup.free).
 
-⏰ **Zuletzt aktualisiert:** `2026-12-29 02:28:07 MESZ (Deutschland)` | `00:28:07 UTC`
+⏰ **Zuletzt aktualisiert:** `2026-12-29 02:32:18 MESZ (Deutschland)` | `00:32:18 UTC`
 
 ## 🛒 Gutschein einlösen
 - 🇩🇪 **Deutscher Warenkorb:** [https://www.netcup.com/de/checkout/warenkorb](https://www.netcup.com/de/checkout/warenkorb?ref=257842)
@@ -63,11 +63,11 @@
   - [`6878nc17981541050`](https://www.netcup.com/de/checkout/warenkorb?gutschein=6878nc17981541050&ref=257842) *(Klicken zum Einlösen)*
   - [`6878nc17980698180`](https://www.netcup.com/de/checkout/warenkorb?gutschein=6878nc17980698180&ref=257842) *(Klicken zum Einlösen)*
 - **VPS 4000 G12.5 Voucher (1 Month Free)** - *Multi-core & large memory for high-traffic apps and databases.*
+  - [`6879nc17985043310`](https://www.netcup.com/de/checkout/warenkorb?gutschein=6879nc17985043310&ref=257842) *(Klicken zum Einlösen)*
   - [`6879nc17984842330`](https://www.netcup.com/de/checkout/warenkorb?gutschein=6879nc17984842330&ref=257842) *(Klicken zum Einlösen)*
   - [`6879nc17984837260`](https://www.netcup.com/de/checkout/warenkorb?gutschein=6879nc17984837260&ref=257842) *(Klicken zum Einlösen)*
   - [`6879nc17984638440`](https://www.netcup.com/de/checkout/warenkorb?gutschein=6879nc17984638440&ref=257842) *(Klicken zum Einlösen)*
   - [`6879nc17982165470`](https://www.netcup.com/de/checkout/warenkorb?gutschein=6879nc17982165470&ref=257842) *(Klicken zum Einlösen)*
-  - [`6879nc17980884810`](https://www.netcup.com/de/checkout/warenkorb?gutschein=6879nc17980884810&ref=257842) *(Klicken zum Einlösen)*
 - **VPS 8000 G12.5 Voucher (1 Month Free)** - *Large specification VPS for resource-intensive concurrent tasks.*
   - [`6880nc17985030890`](https://www.netcup.com/de/checkout/warenkorb?gutschein=6880nc17985030890&ref=257842) *(Klicken zum Einlösen)*
   - [`6880nc17984837300`](https://www.netcup.com/de/checkout/warenkorb?gutschein=6880nc17984837300&ref=257842) *(Klicken zum Einlösen)*
