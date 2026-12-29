@@ -3,7 +3,7 @@
 # ⚡ Netcup 优惠码与折扣券实时集合
 > 🏷️ 经过自动实时验证的 Netcup 优惠码集合，与 [netcup.free](https://netcup.free) 网站保持完全同步更新。
 
-⏰ **最后更新时间:** `2026-12-30 06:43:03 北京时间 (UTC+8)` | `00:43:03 德国时间 (UTC+2)`
+⏰ **最后更新时间:** `2026-12-30 06:47:17 北京时间 (UTC+8)` | `00:47:17 德国时间 (UTC+2)`
 
 ## 🛒 快捷兑换通道
 - 🇩🇪 **德语结账购物车:** [netcup.com/de/checkout/warenkorb](https://www.netcup.com/de/checkout/warenkorb?ref=257842)
@@ -51,14 +51,14 @@
 ### VPS 云服务器 (G12.5 代 AMD EPYC 9645)
 
 - **VPS 1000 G12.5 Voucher (1 Month Free)** - *Best budget starter VPS for personal blogs and lightweight apps.*
-  - [`6877nc17981278100`](https://www.netcup.com/en/checkout/cart?gutschein=6877nc17981278100&ref=257842) *(点击自动填入购物车)*
+  - [`6877nc17985844280`](https://www.netcup.com/en/checkout/cart?gutschein=6877nc17985844280&ref=257842) *(点击自动填入购物车)*
   - [`6877nc17980608450`](https://www.netcup.com/en/checkout/cart?gutschein=6877nc17980608450&ref=257842) *(点击自动填入购物车)*
   - [`6877nc17980212100`](https://www.netcup.com/en/checkout/cart?gutschein=6877nc17980212100&ref=257842) *(点击自动填入购物车)*
   - [`6877nc17979452190`](https://www.netcup.com/en/checkout/cart?gutschein=6877nc17979452190&ref=257842) *(点击自动填入购物车)*
   - [`6877nc17967275190`](https://www.netcup.com/en/checkout/cart?gutschein=6877nc17967275190&ref=257842) *(点击自动填入购物车)*
 - **VPS 2000 G12.5 Voucher (1 Month Free)** - *Balanced resource allocation for dev testing and Docker containers.*
+  - [`6878nc17985844300`](https://www.netcup.com/en/checkout/cart?gutschein=6878nc17985844300&ref=257842) *(点击自动填入购物车)*
   - [`6878nc17985747590`](https://www.netcup.com/en/checkout/cart?gutschein=6878nc17985747590&ref=257842) *(点击自动填入购物车)*
-  - [`6878nc17984864660`](https://www.netcup.com/en/checkout/cart?gutschein=6878nc17984864660&ref=257842) *(点击自动填入购物车)*
   - [`6878nc17983109390`](https://www.netcup.com/en/checkout/cart?gutschein=6878nc17983109390&ref=257842) *(点击自动填入购物车)*
   - [`6878nc17981541050`](https://www.netcup.com/en/checkout/cart?gutschein=6878nc17981541050&ref=257842) *(点击自动填入购物车)*
   - [`6878nc17980698180`](https://www.netcup.com/en/checkout/cart?gutschein=6878nc17980698180&ref=257842) *(点击自动填入购物车)*
