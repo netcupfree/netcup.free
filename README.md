@@ -3,7 +3,7 @@
 # ⚡ Verified Netcup Coupons & Voucher Codes
 > 🏷️ Curated and real-time verified Netcup voucher codes. Synchronized directly with [netcup.free](https://netcup.free).
 
-⏰ **Last Updated:** `2026-12-29 01:26:02 UTC` | `09:26:02 CST (UTC+8)` | `03:26:02 CEST (UTC+2)`
+⏰ **Last Updated:** `2026-12-29 01:30:15 UTC` | `09:30:15 CST (UTC+8)` | `03:30:15 CEST (UTC+2)`
 
 ## 🛒 How to Redeem
 - 🇩🇪 **German Checkout:** [https://www.netcup.com/de/checkout/warenkorb](https://www.netcup.com/de/checkout/warenkorb?ref=257842)
@@ -30,10 +30,10 @@
   - [`6874nc17984031210`](https://www.netcup.com/en/checkout/cart?gutschein=6874nc17984031210&ref=257842) *(Click code to redeem directly)*
   - [`6874nc17983509210`](https://www.netcup.com/en/checkout/cart?gutschein=6874nc17983509210&ref=257842) *(Click code to redeem directly)*
 - **Root Server 2000 G12.5 Voucher (1 Month Free)** - *High performance production environment for medium to large apps.*
+  - [`6875nc17985078070`](https://www.netcup.com/en/checkout/cart?gutschein=6875nc17985078070&ref=257842) *(Click code to redeem directly)*
   - [`6875nc17985001100`](https://www.netcup.com/en/checkout/cart?gutschein=6875nc17985001100&ref=257842) *(Click code to redeem directly)*
   - [`6875nc17984931650`](https://www.netcup.com/en/checkout/cart?gutschein=6875nc17984931650&ref=257842) *(Click code to redeem directly)*
   - [`6875nc17984837191`](https://www.netcup.com/en/checkout/cart?gutschein=6875nc17984837191&ref=257842) *(Click code to redeem directly)*
-  - [`6875nc17984210190`](https://www.netcup.com/en/checkout/cart?gutschein=6875nc17984210190&ref=257842) *(Click code to redeem directly)*
   - [`6875nc17983456990`](https://www.netcup.com/en/checkout/cart?gutschein=6875nc17983456990&ref=257842) *(Click code to redeem directly)*
 - **Root Server 4000 G12.5 Voucher (€5 Off)** - *Extreme computing power with high capacity NVMe storage.*
   - [`36nc17970584744`](https://www.netcup.com/en/checkout/cart?gutschein=36nc17970584744&ref=257842) *(Click code to redeem directly)*
