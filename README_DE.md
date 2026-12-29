@@ -3,7 +3,7 @@
 # ⚡ Verifizierte Netcup Gutscheine & Rabattcodes
 > 🏷️ Eine kuratierte Liste von aktiven Netcup Gutscheincodes. Automatisch synchronisiert mit [netcup.free](https://netcup.free).
 
-⏰ **Zuletzt aktualisiert:** `2026-12-29 20:51:33 MESZ (Deutschland)` | `18:51:33 UTC`
+⏰ **Zuletzt aktualisiert:** `2026-12-29 20:59:54 MESZ (Deutschland)` | `18:59:54 UTC`
 
 ## 🛒 Gutschein einlösen
 - 🇩🇪 **Deutscher Warenkorb:** [https://www.netcup.com/de/checkout/warenkorb](https://www.netcup.com/de/checkout/warenkorb?ref=257842)
@@ -30,7 +30,7 @@
   - [`6874nc17984031210`](https://www.netcup.com/de/checkout/warenkorb?gutschein=6874nc17984031210&ref=257842) *(Klicken zum Einlösen)*
   - [`6874nc17983509210`](https://www.netcup.com/de/checkout/warenkorb?gutschein=6874nc17983509210&ref=257842) *(Klicken zum Einlösen)*
 - **Root Server 2000 G12.5 Voucher (1 Month Free)** - *High performance production environment for medium to large apps.*
-  - [`6875nc17985078070`](https://www.netcup.com/de/checkout/warenkorb?gutschein=6875nc17985078070&ref=257842) *(Klicken zum Einlösen)*
+  - [`6875nc17985705380`](https://www.netcup.com/de/checkout/warenkorb?gutschein=6875nc17985705380&ref=257842) *(Klicken zum Einlösen)*
   - [`6875nc17985001100`](https://www.netcup.com/de/checkout/warenkorb?gutschein=6875nc17985001100&ref=257842) *(Klicken zum Einlösen)*
   - [`6875nc17984931650`](https://www.netcup.com/de/checkout/warenkorb?gutschein=6875nc17984931650&ref=257842) *(Klicken zum Einlösen)*
   - [`6875nc17984837191`](https://www.netcup.com/de/checkout/warenkorb?gutschein=6875nc17984837191&ref=257842) *(Klicken zum Einlösen)*
@@ -78,10 +78,10 @@
 ### Webhosting (Inklusivdomain & SSD)
 
 - **Webhosting 2000 Voucher (30% Lifetime Off)** - *Managed shared web hosting with included free domain for WordPress.*
+  - [`5207nc17985705401`](https://www.netcup.com/de/checkout/warenkorb?gutschein=5207nc17985705401&ref=257842) *(Klicken zum Einlösen)*
+  - [`5207nc17985705400`](https://www.netcup.com/de/checkout/warenkorb?gutschein=5207nc17985705400&ref=257842) *(Klicken zum Einlösen)*
   - [`5207nc17985020950`](https://www.netcup.com/de/checkout/warenkorb?gutschein=5207nc17985020950&ref=257842) *(Klicken zum Einlösen)*
-  - [`5207nc17984944100`](https://www.netcup.com/de/checkout/warenkorb?gutschein=5207nc17984944100&ref=257842) *(Klicken zum Einlösen)*
   - [`5207nc17984941580`](https://www.netcup.com/de/checkout/warenkorb?gutschein=5207nc17984941580&ref=257842) *(Klicken zum Einlösen)*
-  - [`5207nc17984501350`](https://www.netcup.com/de/checkout/warenkorb?gutschein=5207nc17984501350&ref=257842) *(Klicken zum Einlösen)*
   - [`5207nc17984031232`](https://www.netcup.com/de/checkout/warenkorb?gutschein=5207nc17984031232&ref=257842) *(Klicken zum Einlösen)*
 - **Webhosting 4000 Voucher (30% Lifetime Off)** - *Advanced web hosting with large storage capacity & multi-site support.*
   - [`5208nc17984737030`](https://www.netcup.com/de/checkout/warenkorb?gutschein=5208nc17984737030&ref=257842) *(Klicken zum Einlösen)*
