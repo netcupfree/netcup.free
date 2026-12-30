@@ -3,7 +3,7 @@
 # ⚡ Verifizierte Netcup Gutscheine & Rabattcodes
 > 🏷️ Eine kuratierte Liste von aktiven Netcup Gutscheincodes. Automatisch synchronisiert mit [netcup.free](https://netcup.free).
 
-⏰ **Zuletzt aktualisiert:** `2026-12-30 19:40:27 MESZ (Deutschland)` | `17:40:27 UTC`
+⏰ **Zuletzt aktualisiert:** `2026-12-30 19:44:42 MESZ (Deutschland)` | `17:44:42 UTC`
 
 ## 🛒 Gutschein einlösen
 - 🇩🇪 **Deutscher Warenkorb:** [https://www.netcup.com/de/checkout/warenkorb](https://www.netcup.com/de/checkout/warenkorb?ref=257842)
@@ -30,10 +30,10 @@
   - [`6874nc17985774840`](https://www.netcup.com/de/checkout/warenkorb?gutschein=6874nc17985774840&ref=257842) *(Klicken zum Einlösen)*
   - [`6874nc17984031210`](https://www.netcup.com/de/checkout/warenkorb?gutschein=6874nc17984031210&ref=257842) *(Klicken zum Einlösen)*
 - **Root Server 2000 G12.5 Voucher (1 Month Free)** - *High performance production environment for medium to large apps.*
+  - [`6875nc17986526720`](https://www.netcup.com/de/checkout/warenkorb?gutschein=6875nc17986526720&ref=257842) *(Klicken zum Einlösen)*
   - [`6875nc17986454640`](https://www.netcup.com/de/checkout/warenkorb?gutschein=6875nc17986454640&ref=257842) *(Klicken zum Einlösen)*
   - [`6875nc17986377480`](https://www.netcup.com/de/checkout/warenkorb?gutschein=6875nc17986377480&ref=257842) *(Klicken zum Einlösen)*
   - [`6875nc17986045110`](https://www.netcup.com/de/checkout/warenkorb?gutschein=6875nc17986045110&ref=257842) *(Klicken zum Einlösen)*
-  - [`6875nc17985923680`](https://www.netcup.com/de/checkout/warenkorb?gutschein=6875nc17985923680&ref=257842) *(Klicken zum Einlösen)*
   - [`6875nc17983456990`](https://www.netcup.com/de/checkout/warenkorb?gutschein=6875nc17983456990&ref=257842) *(Klicken zum Einlösen)*
 - **Root Server 4000 G12.5 Voucher (€5 Off)** - *Extreme computing power with high capacity NVMe storage.*
   - [`36nc17970584744`](https://www.netcup.com/de/checkout/warenkorb?gutschein=36nc17970584744&ref=257842) *(Klicken zum Einlösen)*
