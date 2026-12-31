@@ -3,7 +3,7 @@
 # ⚡ Verifizierte Netcup Gutscheine & Rabattcodes
 > 🏷️ Eine kuratierte Liste von aktiven Netcup Gutscheincodes. Automatisch synchronisiert mit [netcup.free](https://netcup.free).
 
-⏰ **Zuletzt aktualisiert:** `2026-12-31 15:42:27 MESZ (Deutschland)` | `13:42:27 UTC`
+⏰ **Zuletzt aktualisiert:** `2026-12-31 15:46:45 MESZ (Deutschland)` | `13:46:45 UTC`
 
 ## 🛒 Gutschein einlösen
 - 🇩🇪 **Deutscher Warenkorb:** [https://www.netcup.com/de/checkout/warenkorb](https://www.netcup.com/de/checkout/warenkorb?ref=257842)
@@ -30,9 +30,9 @@
   - [`6874nc17986501820`](https://www.netcup.com/de/checkout/warenkorb?gutschein=6874nc17986501820&ref=257842) *(Klicken zum Einlösen)*
   - [`6874nc17986132010`](https://www.netcup.com/de/checkout/warenkorb?gutschein=6874nc17986132010&ref=257842) *(Klicken zum Einlösen)*
 - **Root Server 2000 G12.5 Voucher (1 Month Free)** - *High performance production environment for medium to large apps.*
+  - [`6875nc17987247921`](https://www.netcup.com/de/checkout/warenkorb?gutschein=6875nc17987247921&ref=257842) *(Klicken zum Einlösen)*
+  - [`6875nc17987247920`](https://www.netcup.com/de/checkout/warenkorb?gutschein=6875nc17987247920&ref=257842) *(Klicken zum Einlösen)*
   - [`6875nc17986616020`](https://www.netcup.com/de/checkout/warenkorb?gutschein=6875nc17986616020&ref=257842) *(Klicken zum Einlösen)*
-  - [`6875nc17986536690`](https://www.netcup.com/de/checkout/warenkorb?gutschein=6875nc17986536690&ref=257842) *(Klicken zum Einlösen)*
-  - [`6875nc17986526720`](https://www.netcup.com/de/checkout/warenkorb?gutschein=6875nc17986526720&ref=257842) *(Klicken zum Einlösen)*
   - [`6875nc17986454640`](https://www.netcup.com/de/checkout/warenkorb?gutschein=6875nc17986454640&ref=257842) *(Klicken zum Einlösen)*
   - [`6875nc17983456990`](https://www.netcup.com/de/checkout/warenkorb?gutschein=6875nc17983456990&ref=257842) *(Klicken zum Einlösen)*
 - **Root Server 4000 G12.5 Voucher (€5 Off)** - *Extreme computing power with high capacity NVMe storage.*
@@ -42,8 +42,8 @@
   - [`36nc17970584741`](https://www.netcup.com/de/checkout/warenkorb?gutschein=36nc17970584741&ref=257842) *(Klicken zum Einlösen)*
   - [`36nc17970584740`](https://www.netcup.com/de/checkout/warenkorb?gutschein=36nc17970584740&ref=257842) *(Klicken zum Einlösen)*
 - **Root Server 8000 G12.5 Voucher (1 Month Free)** - *Flagship dedicated server specs with multi-cores, high RAM & storage.*
+  - [`6876nc17987247940`](https://www.netcup.com/de/checkout/warenkorb?gutschein=6876nc17987247940&ref=257842) *(Klicken zum Einlösen)*
   - [`6876nc17986772110`](https://www.netcup.com/de/checkout/warenkorb?gutschein=6876nc17986772110&ref=257842) *(Klicken zum Einlösen)*
-  - [`6876nc17986444670`](https://www.netcup.com/de/checkout/warenkorb?gutschein=6876nc17986444670&ref=257842) *(Klicken zum Einlösen)*
   - [`6876nc17980680620`](https://www.netcup.com/de/checkout/warenkorb?gutschein=6876nc17980680620&ref=257842) *(Klicken zum Einlösen)*
   - [`6876nc17979786550`](https://www.netcup.com/de/checkout/warenkorb?gutschein=6876nc17979786550&ref=257842) *(Klicken zum Einlösen)*
   - [`6876nc17968536910`](https://www.netcup.com/de/checkout/warenkorb?gutschein=6876nc17968536910&ref=257842) *(Klicken zum Einlösen)*
@@ -51,7 +51,7 @@
 ### vServer (VPS G12.5)
 
 - **VPS 1000 G12.5 Voucher (1 Month Free)** - *Best budget starter VPS for personal blogs and lightweight apps.*
-  - [`6877nc17986668000`](https://www.netcup.com/de/checkout/warenkorb?gutschein=6877nc17986668000&ref=257842) *(Klicken zum Einlösen)*
+  - [`6877nc17987247960`](https://www.netcup.com/de/checkout/warenkorb?gutschein=6877nc17987247960&ref=257842) *(Klicken zum Einlösen)*
   - [`6877nc17986509340`](https://www.netcup.com/de/checkout/warenkorb?gutschein=6877nc17986509340&ref=257842) *(Klicken zum Einlösen)*
   - [`6877nc17980212100`](https://www.netcup.com/de/checkout/warenkorb?gutschein=6877nc17980212100&ref=257842) *(Klicken zum Einlösen)*
   - [`6877nc17979452190`](https://www.netcup.com/de/checkout/warenkorb?gutschein=6877nc17979452190&ref=257842) *(Klicken zum Einlösen)*
@@ -90,10 +90,10 @@
   - [`5208nc17978594780`](https://www.netcup.com/de/checkout/warenkorb?gutschein=5208nc17978594780&ref=257842) *(Klicken zum Einlösen)*
   - [`5208nc17968643790`](https://www.netcup.com/de/checkout/warenkorb?gutschein=5208nc17968643790&ref=257842) *(Klicken zum Einlösen)*
 - **Webhosting 8000 Voucher (30% Lifetime Off)** - *Flagship managed web hosting for enterprise workloads & high storage.*
+  - [`5209nc17987247980`](https://www.netcup.com/de/checkout/warenkorb?gutschein=5209nc17987247980&ref=257842) *(Klicken zum Einlösen)*
   - [`5209nc17987086790`](https://www.netcup.com/de/checkout/warenkorb?gutschein=5209nc17987086790&ref=257842) *(Klicken zum Einlösen)*
   - [`5209nc17986982690`](https://www.netcup.com/de/checkout/warenkorb?gutschein=5209nc17986982690&ref=257842) *(Klicken zum Einlösen)*
   - [`5209nc17986687840`](https://www.netcup.com/de/checkout/warenkorb?gutschein=5209nc17986687840&ref=257842) *(Klicken zum Einlösen)*
-  - [`5209nc17986364990`](https://www.netcup.com/de/checkout/warenkorb?gutschein=5209nc17986364990&ref=257842) *(Klicken zum Einlösen)*
   - [`5209nc17982160460`](https://www.netcup.com/de/checkout/warenkorb?gutschein=5209nc17982160460&ref=257842) *(Klicken zum Einlösen)*
 
 ## 🚀 Technische Spezifikationen (Netcup G12.5 Generation)
