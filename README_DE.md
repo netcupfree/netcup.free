@@ -3,7 +3,7 @@
 # ⚡ Verifizierte Netcup Gutscheine & Rabattcodes
 > 🏷️ Eine kuratierte Liste von aktiven Netcup Gutscheincodes. Automatisch synchronisiert mit [netcup.free](https://netcup.free).
 
-⏰ **Zuletzt aktualisiert:** `2027-01-01 08:29:58 MESZ (Deutschland)` | `06:29:58 UTC`
+⏰ **Zuletzt aktualisiert:** `2027-01-01 08:34:12 MESZ (Deutschland)` | `06:34:12 UTC`
 
 ## 🛒 Gutschein einlösen
 - 🇩🇪 **Deutscher Warenkorb:** [https://www.netcup.com/de/checkout/warenkorb](https://www.netcup.com/de/checkout/warenkorb?ref=257842)
@@ -24,16 +24,16 @@
 ### Root Server (RS G12.5 - Dedizierte CPU)
 
 - **Root Server 1000 G12.5 Voucher (2 Months Free)** - *Dedicated CPU cores & high performance guarantee. Best seller for hosting.*
+  - [`6874nc17987852430`](https://www.netcup.com/de/checkout/warenkorb?gutschein=6874nc17987852430&ref=257842) *(Klicken zum Einlösen)*
   - [`6874nc17987745770`](https://www.netcup.com/de/checkout/warenkorb?gutschein=6874nc17987745770&ref=257842) *(Klicken zum Einlösen)*
   - [`6874nc17987527920`](https://www.netcup.com/de/checkout/warenkorb?gutschein=6874nc17987527920&ref=257842) *(Klicken zum Einlösen)*
   - [`6874nc17987485820`](https://www.netcup.com/de/checkout/warenkorb?gutschein=6874nc17987485820&ref=257842) *(Klicken zum Einlösen)*
   - [`6874nc17987171040`](https://www.netcup.com/de/checkout/warenkorb?gutschein=6874nc17987171040&ref=257842) *(Klicken zum Einlösen)*
-  - [`6874nc17986501820`](https://www.netcup.com/de/checkout/warenkorb?gutschein=6874nc17986501820&ref=257842) *(Klicken zum Einlösen)*
 - **Root Server 2000 G12.5 Voucher (1 Month Free)** - *High performance production environment for medium to large apps.*
+  - [`6875nc17987852450`](https://www.netcup.com/de/checkout/warenkorb?gutschein=6875nc17987852450&ref=257842) *(Klicken zum Einlösen)*
   - [`6875nc17987247921`](https://www.netcup.com/de/checkout/warenkorb?gutschein=6875nc17987247921&ref=257842) *(Klicken zum Einlösen)*
   - [`6875nc17987247920`](https://www.netcup.com/de/checkout/warenkorb?gutschein=6875nc17987247920&ref=257842) *(Klicken zum Einlösen)*
   - [`6875nc17986616020`](https://www.netcup.com/de/checkout/warenkorb?gutschein=6875nc17986616020&ref=257842) *(Klicken zum Einlösen)*
-  - [`6875nc17986454640`](https://www.netcup.com/de/checkout/warenkorb?gutschein=6875nc17986454640&ref=257842) *(Klicken zum Einlösen)*
   - [`6875nc17983456990`](https://www.netcup.com/de/checkout/warenkorb?gutschein=6875nc17983456990&ref=257842) *(Klicken zum Einlösen)*
 - **Root Server 4000 G12.5 Voucher (€5 Off)** - *Extreme computing power with high capacity NVMe storage.*
   - [`36nc17970584744`](https://www.netcup.com/de/checkout/warenkorb?gutschein=36nc17970584744&ref=257842) *(Klicken zum Einlösen)*
