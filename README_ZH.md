@@ -3,7 +3,7 @@
 # ⚡ Netcup 优惠码与折扣券实时集合
 > 🏷️ 经过自动实时验证的 Netcup 优惠码集合，与 [netcup.free](https://netcup.free) 网站保持完全同步更新。
 
-⏰ **最后更新时间:** `2027-01-03 02:47:15 北京时间 (UTC+8)` | `20:47:15 德国时间 (UTC+2)`
+⏰ **最后更新时间:** `2027-01-03 02:51:27 北京时间 (UTC+8)` | `20:51:27 德国时间 (UTC+2)`
 
 ## 🛒 快捷兑换通道
 - 🇩🇪 **德语结账购物车:** [netcup.com/de/checkout/warenkorb](https://www.netcup.com/de/checkout/warenkorb?ref=257842)
@@ -69,8 +69,8 @@
   - [`6879nc17985777360`](https://www.netcup.com/en/checkout/cart?gutschein=6879nc17985777360&ref=257842) *(点击自动填入购物车)*
   - [`6879nc17985201980`](https://www.netcup.com/en/checkout/cart?gutschein=6879nc17985201980&ref=257842) *(点击自动填入购物车)*
 - **VPS 8000 G12.5 Voucher (1 Month Free)** - *Large specification VPS for resource-intensive concurrent tasks.*
+  - [`6880nc17989158790`](https://www.netcup.com/en/checkout/cart?gutschein=6880nc17989158790&ref=257842) *(点击自动填入购物车)*
   - [`6880nc17988409760`](https://www.netcup.com/en/checkout/cart?gutschein=6880nc17988409760&ref=257842) *(点击自动填入购物车)*
-  - [`6880nc17988402301`](https://www.netcup.com/en/checkout/cart?gutschein=6880nc17988402301&ref=257842) *(点击自动填入购物车)*
   - [`6880nc17988402300`](https://www.netcup.com/en/checkout/cart?gutschein=6880nc17988402300&ref=257842) *(点击自动填入购物车)*
   - [`6880nc17980506470`](https://www.netcup.com/en/checkout/cart?gutschein=6880nc17980506470&ref=257842) *(点击自动填入购物车)*
   - [`6880nc17911738350`](https://www.netcup.com/en/checkout/cart?gutschein=6880nc17911738350&ref=257842) *(点击自动填入购物车)*
