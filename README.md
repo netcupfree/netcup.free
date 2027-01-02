@@ -3,7 +3,7 @@
 # ⚡ Verified Netcup Coupons & Voucher Codes
 > 🏷️ Curated and real-time verified Netcup voucher codes. Synchronized directly with [netcup.free](https://netcup.free).
 
-⏰ **Last Updated:** `2027-01-02 10:35:10 UTC` | `18:35:10 CST (UTC+8)` | `12:35:10 CEST (UTC+2)`
+⏰ **Last Updated:** `2027-01-02 10:39:22 UTC` | `18:39:22 CST (UTC+8)` | `12:39:22 CEST (UTC+2)`
 
 ## 🛒 How to Redeem
 - 🇩🇪 **German Checkout:** [https://www.netcup.com/de/checkout/warenkorb](https://www.netcup.com/de/checkout/warenkorb?ref=257842)
@@ -24,10 +24,10 @@
 ### Root Servers (RS G12.5 - Dedicated AMD EPYC Cores)
 
 - **Root Server 1000 G12.5 Voucher (2 Months Free)** - *Dedicated CPU cores & high performance guarantee. Best seller for hosting.*
+  - [`6874nc17988863540`](https://www.netcup.com/en/checkout/cart?gutschein=6874nc17988863540&ref=257842) *(Click code to redeem directly)*
   - [`6874nc17988841220`](https://www.netcup.com/en/checkout/cart?gutschein=6874nc17988841220&ref=257842) *(Click code to redeem directly)*
   - [`6874nc17988729540`](https://www.netcup.com/en/checkout/cart?gutschein=6874nc17988729540&ref=257842) *(Click code to redeem directly)*
   - [`6874nc17987852430`](https://www.netcup.com/en/checkout/cart?gutschein=6874nc17987852430&ref=257842) *(Click code to redeem directly)*
-  - [`6874nc17987745770`](https://www.netcup.com/en/checkout/cart?gutschein=6874nc17987745770&ref=257842) *(Click code to redeem directly)*
   - [`6874nc17987171040`](https://www.netcup.com/en/checkout/cart?gutschein=6874nc17987171040&ref=257842) *(Click code to redeem directly)*
 - **Root Server 2000 G12.5 Voucher (1 Month Free)** - *High performance production environment for medium to large apps.*
   - [`6875nc17988759310`](https://www.netcup.com/en/checkout/cart?gutschein=6875nc17988759310&ref=257842) *(Click code to redeem directly)*
